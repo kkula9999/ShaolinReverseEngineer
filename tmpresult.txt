@@ -1,6 +1,181 @@
-REV: SO-DIAG-20261202-214159
-SCRIPT_EXISTS: YES
+REV: SO-20261202-2142
 EXIT_CODE: 0
-OUTPUT_SIZE: 0
+SCRIPT_SIZE: 1999
+SCRIPT_SHA256: fe38a2c1b7fb478cadb4d091007a27b816916f181b7b04884e643fc25c568b0b
+=== FUNCTION CATALOG ===
+Rows: 47923
+Status: {'SUCCESS': 47918, 'Exported': 4, 'FAILED': 1}
+Modules: 21
 
-=== OUTPUT ===
+=== CLASSIFICATION COVERAGE ===
+Rows: 47923
+
+Primary Category:
+  UNCLASSIFIED: 47923
+
+Secondary Category:
+  (EMPTY): 47923
+
+Classification Method:
+  NOT_CLASSIFIED: 47923
+
+Review Status:
+  PENDING: 47923
+
+=== KEY CONSISTENCY ===
+Catalog keys: 47923
+Classification keys: 47923
+Missing classification: 0
+Extra classification: 0
+
+=== EXISTING INDEX FILE CANDIDATES ===
+analysis-output/Import_ShaoLinLogin.log | 20,369 bytes
+analysis-output/Launcher_StringXrefs.log | 20,844 bytes
+analysis-results/ClientA_FunctionCatalog_Reconciliation_20261127.md | 3,552 bytes
+analysis-results/ClientA_FunctionCatalog_UpdatePreview_20261127.md | 2,432 bytes
+analysis-results/CrossModuleRelationshipDB/ExternalSymbolReferences.csv | 572,428 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/CrossModule_API_CallGraph.csv | 953,647 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/FunctionLevel_API_Call_Summary.csv | 3,089,079 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/FunctionLevel_API_Calls.csv | 6,312,360 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/IAT_Instruction_Classification.csv | 12,784,459 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/IAT_Reference_Matches.csv | 2,294,146 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/IAT_Reference_Matches_Corrected.csv | 7,616,608 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/InternalDLL_Imports.csv | 304,606 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Module_API_Dependency_Detail.csv | 93,034 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_Exports.csv | 1,153,119 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_ImportExport_Resolution.csv | 724,797 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_ImportExport_Resolution_Summary.txt | 1,100 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_ImportExport_Summary.txt | 297,803 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_Imports.csv | 375,803 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_Imports_WithIAT.csv | 467,950 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_Imports_WithIAT_Corrected.csv | 516,741 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_InternalImportResolution.csv | 490,552 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/ShaoLinExe_FunctionLevel_API_Calls.csv | 4,437,075 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Unmapped_CallSite_Objdump_Functions.txt | 27,898 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Unmapped_CallSite_Range_Analysis.txt | 5,908 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Unmapped_IAT_CallSite_Disassembly.txt | 210,672 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Unmapped_IAT_CallSite_Investigation.txt | 33,896 bytes
+analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Verified_IAT_API_Calls.csv | 12,053,352 bytes
+analysis-results/CrossModuleRelationshipDB/References_AllModules.csv | 185,227,829 bytes
+analysis-results/GlobalRelationships/404.dll/References_v2.csv | 626,476 bytes
+analysis-results/GlobalRelationships/Basic.dll/References_v2.csv | 2,694,908 bytes
+analysis-results/GlobalRelationships/DataManager.dll/References_v2.csv | 1,317,628 bytes
+analysis-results/GlobalRelationships/FxTool.dll/References_v2.csv | 6,149,085 bytes
+analysis-results/GlobalRelationships/IJL15.DLL/References_v2.csv | 4,664,750 bytes
+analysis-results/GlobalRelationships/InsBig5.dll/References_v2.csv | 571,102 bytes
+analysis-results/GlobalRelationships/InsGB.dll/References_v2.csv | 563,394 bytes
+analysis-results/GlobalRelationships/MSVCP60.DLL/References_v2.csv | 5,139,156 bytes
+analysis-results/GlobalRelationships/MissionK.dll/References_v2.csv | 8,398,093 bytes
+analysis-results/GlobalRelationships/NetThread.dll/References.csv | 1,047,280 bytes
+analysis-results/GlobalRelationships/NetThread.dll/References_v2.csv | 2,171,622 bytes
+analysis-results/GlobalRelationships/NiAnimation11VC60.dll/References_v2.csv | 14,980,712 bytes
+analysis-results/GlobalRelationships/NiCollision11VC60.dll/References_v2.csv | 13,360,146 bytes
+analysis-results/GlobalRelationships/NiDX8Renderer11VC60.dll/References_v2.csv | 13,887,026 bytes
+analysis-results/GlobalRelationships/NiMain11VC60.dll/References_v2.csv | 23,700,067 bytes
+analysis-results/GlobalRelationships/NiOldParticle11VC60.dll/References_v2.csv | 2,751,859 bytes
+analysis-results/GlobalRelationships/NiParticle11VC60.dll/References_v2.csv | 7,581,888 bytes
+analysis-results/GlobalRelationships/NiSystem11VC60.dll/References_v2.csv | 493,695 bytes
+analysis-results/GlobalRelationships/ShaoLin.exe/References_v2.csv | 85,654,433 bytes
+analysis-results/GlobalRelationships/ShaoLinLogin.exe/References_v2.csv | 21,041,504 bytes
+analysis-results/GlobalRelationships/UIBase.dll/References_v2.csv | 6,309,492 bytes
+analysis-results/GlobalRelationships/libmySQL.dll/References_v2.csv | 3,391,134 bytes
+analysis-results/XREF_NetThread.dll_100091db.txt | 366 bytes
+analysis-results/XREF_NetThread.dll_10009655.txt | 364 bytes
+analysis-results/XREF_NetThread.dll_10009687.txt | 476 bytes
+analysis-results/XREF_NetThread.dll_10009e78.txt | 356 bytes
+analysis-results/XREF_NetThread.dll_1000a67f.txt | 342 bytes
+logs/BuildFunctionCatalog.log | 5,135 bytes
+logs/Export_404.log | 5,275 bytes
+logs/Export_Basic.log | 5,289 bytes
+logs/Export_ShaoLin.log | 5,305 bytes
+logs/FunctionCatalogExport/ExportSummary.csv | 699 bytes
+logs/Import_ClientA.log | 128,854 bytes
+logs/InspectCandidateFunctionReferences.log | 6,354 bytes
+logs/InspectUnresolvedCallSites.log | 18,698 bytes
+logs/XREF_100091db.log | 4,248 bytes
+registry/ClientA_FunctionCatalog.backup_20261127_201551.csv | 614,256 bytes
+registry/ClientA_FunctionCatalog.backup_20261127_222010.csv | 524,467 bytes
+registry/ClientA_FunctionCatalog.backup_20261128_014925.csv | 4,705,114 bytes
+registry/ClientA_FunctionCatalog.csv | 4,561,356 bytes
+registry/ClientA_FunctionCatalog.csv.pre_004377c8 | 614,200 bytes
+registry/ClientA_FunctionCatalog.csv.pre_launcher_sync | 609,038 bytes
+registry/ClientA_FunctionCatalog_DECOMPILE_PREVIEW.csv | 4,561,356 bytes
+registry/ClientA_FunctionCatalog_MERGED_PREVIEW.csv | 4,705,114 bytes
+registry/ClientA_FunctionClassification.csv | 6,526,141 bytes
+scripts/AnalyzeUnmappedCallSiteRanges.py | 2,107 bytes
+scripts/BatchExportFunctions.java | 5,070 bytes
+scripts/BuildCrossModuleAPICallGraph.py | 3,855 bytes
+scripts/BuildFunctionCatalog.java | 3,258 bytes
+scripts/BuildFunctionLevelAPICallGraph.py | 4,799 bytes
+scripts/ClassifyIATInstructions.py | 3,410 bytes
+scripts/ExportAllProgramCatalogs.sh | 2,425 bytes
+scripts/ExportFunctionAddresses.java | 1,844 bytes
+scripts/ExportFunctionXrefs.java | 3,487 bytes
+scripts/ExportProgramFunctions.java | 4,328 bytes
+scripts/ExportTopShaoLinAPIHotspotDecompiles.py | 1,582 bytes
+scripts/ExtractPEImportExport.py | 4,402 bytes
+scripts/ExtractPEImportExport.py.bak_before_hex_hint_fix | 4,391 bytes
+scripts/FindCallers.java | 611 bytes
+scripts/FindCheckVersionCallers.java | 1,243 bytes
+scripts/FindFunctionCallers.java | 1,794 bytes
+scripts/FindJpegOutputCallers.java | 1,264 bytes
+scripts/FindLauncherStringXrefs.java | 2,906 bytes
+scripts/FindSHA1Callers.java | 1,854 bytes
+scripts/FindWrapperCallers.java | 711 bytes
+scripts/InspectAllImageHelperCalls.java | 1,836 bytes
+scripts/InspectBitstreamCallback.java | 949 bytes
+scripts/InspectBitstreamCallerFunctions.java | 969 bytes
+scripts/InspectBitstreamCallerRegion.java | 771 bytes
+scripts/InspectBitstreamCallers.java | 1,030 bytes
+scripts/InspectBitstreamWriterCallers.java | 1,136 bytes
+scripts/InspectBitstreamWriterXrefs.java | 900 bytes
+scripts/InspectCallSites.java | 682 bytes
+scripts/InspectCallbackManagement.java | 1,122 bytes
+scripts/InspectCallbackSlots.java | 1,186 bytes
+scripts/InspectCandidateFunctionReferences.java | 1,255 bytes
+scripts/InspectImageCallbacks.java | 717 bytes
+scripts/InspectImageCallerFlow.java | 1,527 bytes
+scripts/InspectImageHelperCallers.java | 1,980 bytes
+scripts/InspectImportSymbols.java | 479 bytes
+scripts/InspectImportsAndCPU.java | 609 bytes
+scripts/InspectLogin743C0References.java | 684 bytes
+scripts/InspectLoginAllocatorCallers.java | 644 bytes
+scripts/InspectLoginCallerAssembly.java | 606 bytes
+scripts/InspectLoginCallerBufferFlow.java | 514 bytes
+scripts/InspectLoginCallerBufferFlow2.java | 515 bytes
+scripts/InspectLoginCallerContext.java | 974 bytes
+scripts/InspectLoginCallerContinuation.java | 921 bytes
+scripts/InspectLoginCallerFunctionBoundary.java | 598 bytes
+scripts/InspectLoginCallerOutputFields.java | 557 bytes
+scripts/InspectLoginCallerTail.java | 567 bytes
+scripts/InspectLoginFunctionCallers.java | 488 bytes
+scripts/InspectLoginImportSlots.java | 1,730 bytes
+scripts/InspectLoginWriterCallSites.java | 918 bytes
+scripts/InspectNetThreadKeyExports.java | 2,421 bytes
+scripts/InspectSHA1Callers.java | 1,315 bytes
+scripts/InspectUnmappedCallSiteDisassembly.py | 1,632 bytes
+scripts/InspectUnresolvedCallSites.java | 2,412 bytes
+scripts/InvestigateUnmappedIATCallSites.py | 1,927 bytes
+scripts/MapUnmappedCallsToObjdumpFunctions.py | 2,169 bytes
+scripts/RebuildIATWithImageBase.py | 2,476 bytes
+scripts/RegistryExportFunctions.java | 20,500 bytes
+scripts/RegistryExportFunctions.java.pre-fix | 12,323 bytes
+scripts/RegistryExportFunctions.java.pre_crash_detection | 18,744 bytes
+scripts/RegistryExportFunctions.java.pre_dry_run_0008_0010 | 20,499 bytes
+scripts/RegistryExportFunctions.java.pre_live_0008_0010 | 20,499 bytes
+scripts/RegistryExportFunctions.java.pre_live_export | 20,499 bytes
+scripts/RegistryExportFunctions.java.pre_pending_filter | 19,788 bytes
+scripts/RegistryExportFunctions.java.pre_registry_attempt | 18,547 bytes
+scripts/RegistryExportFunctions.java.pre_rollback | 12,237 bytes
+scripts/RegistryExportFunctions.java.pre_txt_attempt | 18,563 bytes
+scripts/RegistryExportFunctions.java.pre_zero_pending_handling | 20,432 bytes
+scripts/RegistryExportFunctions.java.transaction_protected | 18,547 bytes
+scripts/RematchIATReferences.py | 3,203 bytes
+scripts/ResolvePEImports.py | 2,913 bytes
+scripts/ScanLoginCallbackConstants.java | 988 bytes
+scripts/ScanLoginCallbackWrites.java | 827 bytes
+scripts/TraceLoginBitmapCallers.java | 1,934 bytes
+scripts/TraceLoginBitmapXrefs.java | 1,877 bytes
+scripts/ValidateIATCalls.py | 1,825 bytes
+
+Candidate files: 148
