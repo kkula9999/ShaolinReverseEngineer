@@ -1,6 +1,6 @@
-REV: SO-20261202-212623-38f9d3
+REV: SO-20261202-212656-b9b2b2
 === FUNCTION METADATA ===
-Module: NOT FOUND
+Module: ShaoLin.exe
 Function Key: SO-CA-ShaoLin.exe-0040100f
 Function: thunk_FUN_006596cd
 Address: 0040100f
@@ -10,7 +10,6 @@ Size: 5
 void __fastcall thunk_FUN_006596cd(int param_1)
 
 === FUNCTION CALLS ===
-1: thunk_FUN_006596cd
 1: CGUIImage::SetNextRect
 
 === PARAMETER MEMORY OFFSETS ===
