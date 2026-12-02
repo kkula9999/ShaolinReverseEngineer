@@ -5,7 +5,7 @@ LOG_FILE="$WATCH_DIR/Index/github_autosync.log"
 TMP_FILE="$WATCH_DIR/tmpresult.txt"
 
 DEBOUNCE=60
-TMP_DEBOUNCE=15
+TMP_DEBOUNCE=2
 MIN_PUSH_INTERVAL=300
 
 cd "$WATCH_DIR" || exit 1
