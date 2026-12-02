@@ -1,32 +1,77 @@
-=== User systemd services ===
-  UNIT                             LOAD      ACTIVE   SUB  DESCRIPTION
-  dbus.service                     loaded    inactive dead D-Bus User Message Bus
-  dirmngr.service                  loaded    inactive dead GnuPG network certificate management daemon
-  gpg-agent.service                loaded    inactive dead GnuPG cryptographic agent and passphrase cache
-  keyboxd.service                  loaded    inactive dead GnuPG public key management service
-  launchpadlib-cache-clean.service loaded    inactive dead Clean up old files in the Launchpadlib cache
-  pk-debconf-helper.service        loaded    inactive dead debconf communication service
-  snapd.session-agent.service      loaded    inactive dead snapd user session agent
-  ssh-agent.service                loaded    inactive dead OpenSSH Agent
-● systemd-remount-fs.service       not-found inactive dead systemd-remount-fs.service
-  user-session-migration.service   loaded    inactive dead User Session Migration
-  xdg-user-dirs.service            loaded    inactive dead User folders update
+=== Function Catalog Discovery ===
 
-Legend: LOAD   → Reflects whether the unit definition was properly loaded.
-        ACTIVE → The high-level unit activation state, i.e. generalization of SUB.
-        SUB    → The low-level unit activation state, values depend on unit type.
+FILE: /home/ken/ShaolinOnline/registry/ClientA_FunctionCatalog.csv
+Records: 5068
+Columns: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
 
-11 loaded units listed.
-To show all installed unit files use 'systemctl list-unit-files'.
-=== User lingering ===
-Linger=no
-=== SSH Agent processes ===
-47234 ssh-agent -s
-51751 ssh-agent -s
-=== AutoSync processes ===
-52248 bash /home/ken/ShaolinOnline/working/ChatGPT_Exchange/Scripts/GitHubAutoSync.sh
-52253 bash /home/ken/ShaolinOnline/working/ChatGPT_Exchange/Scripts/GitHubAutoSync.sh
-Independent Watcher test: 2026-12-02 20:37:52
-Independent Watcher test: 2026-12-02 20:38:05
-Independent Watcher test: 2026-12-02 20:38:05
-Independent Watcher test: 2026-12-02 20:38:06
+Module:
+  ShaoLinLogin.exe: 5068
+
+Decompile Status:
+  Discovered: 5064
+  Exported: 4
+
+FILE: /home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog.csv
+Records: 47923
+Columns: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
+
+Module:
+  ShaoLin.exe: 22123
+  ShaoLinLogin.exe: 5082
+  NiMain11VC60.dll: 3556
+  MSVCP60.DLL: 2821
+  FxTool.dll: 2753
+  NiDX8Renderer11VC60.dll: 2427
+  NiAnimation11VC60.dll: 1646
+  MissionK.dll: 1601
+  UIBase.dll: 1171
+  NiParticle11VC60.dll: 1046
+  Basic.dll: 726
+  libmySQL.dll: 643
+  NiCollision11VC60.dll: 612
+  IJL15.DLL: 417
+  NetThread.dll: 395
+  NiOldParticle11VC60.dll: 378
+  DataManager.dll: 175
+  NiSystem11VC60.dll: 155
+  InsBig5.dll: 94
+  InsGB.dll: 94
+  404.dll: 8
+
+Decompile Status:
+  SUCCESS: 47918
+  Exported: 4
+  FAILED: 1
+
+FILE: /home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/IsolatedSmokeTest_20261201/ClientA_FunctionCatalog.csv
+Records: 4
+Columns: ['Function Key', 'Module', 'Address', 'Decompile Status']
+
+Module:
+  ShaoLin.exe: 4
+
+Decompile Status:
+  Discovered: 4
+
+FILE: /home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/LoginFunctionTest_20261201/ClientA_FunctionCatalog.csv
+Records: 1
+Columns: ['Function Key', 'Module', 'Address', 'Decompile Status']
+
+Module:
+  ShaoLinLogin.exe: 1
+
+Decompile Status:
+  Discovered: 1
+
+FILE: /home/ken/ShaolinOnline/environments/Production/registry/ClientA_FunctionCatalog.csv
+Records: 5068
+Columns: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
+
+Module:
+  ShaoLinLogin.exe: 5068
+
+Decompile Status:
+  Discovered: 5064
+  Exported: 4
+
+=== END ===
