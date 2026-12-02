@@ -3,9 +3,11 @@
 WATCH_DIR="/home/ken/ShaolinOnline/working/ChatGPT_Exchange"
 LOG_FILE="$WATCH_DIR/Index/github_autosync.log"
 TMP_FILE="$WATCH_DIR/tmpresult.txt"
+LAST_PUSH_FILE="$WATCH_DIR/Index/.github_autosync_last_push"
+LOCK_FILE="/tmp/shaolin_exchange_autosync.lock"
 
-DEBOUNCE=60
 TMP_DEBOUNCE=2
+OTHER_DEBOUNCE=60
 MIN_PUSH_INTERVAL=300
 
 cd "$WATCH_DIR" || exit 1
@@ -20,119 +22,174 @@ if [ ! -d .git ]; then
 fi
 
 if ! command -v inotifywait >/dev/null 2>&1; then
-    log "ERROR: inotify-tools not installed"
+    log "ERROR: inotify-tools missing"
     exit 1
 fi
 
-LAST_PUSH=0
+if ! command -v flock >/dev/null 2>&1; then
+    log "ERROR: flock missing"
+    exit 1
+fi
 
-push_tmpresult() {
+get_last_push() {
+    if [ -f "$LAST_PUSH_FILE" ]; then
+        cat "$LAST_PUSH_FILE"
+    else
+        echo 0
+    fi
+}
+
+set_last_push() {
+    date +%s > "$LAST_PUSH_FILE"
+}
+
+git_commit_push() {
+    local mode="$1"
     local index_file
+    local success=0
+
+    exec 9>"$LOCK_FILE"
+    flock -x 9
+
     index_file=$(mktemp)
 
     GIT_INDEX_FILE="$index_file" git read-tree HEAD || {
         rm -f "$index_file"
+        flock -u 9
         return 1
     }
 
-    GIT_INDEX_FILE="$index_file" git add -- tmpresult.txt
+    if [ "$mode" = "tmp" ]; then
+        GIT_INDEX_FILE="$index_file" git add -- tmpresult.txt
+    else
+        GIT_INDEX_FILE="$index_file" git add -A -- . \
+            ':(exclude)tmpresult.txt' \
+            ':(exclude)Index/github_autosync.log' \
+            ':(exclude)Index/.github_autosync_last_push'
+    fi
 
     if GIT_INDEX_FILE="$index_file" git diff --cached --quiet; then
         rm -f "$index_file"
-        log "tmpresult.txt: no changes"
+        log "$mode: no changes"
+        flock -u 9
         return 0
     fi
 
-    if ! GIT_INDEX_FILE="$index_file" git commit -m "AutoSync: tmpresult $(date '+%Y-%m-%d %H:%M:%S')"; then
+    if ! GIT_INDEX_FILE="$index_file" git commit \
+        -m "AutoSync: $mode $(date '+%Y-%m-%d %H:%M:%S')"; then
         rm -f "$index_file"
+        flock -u 9
         return 1
     fi
 
     rm -f "$index_file"
 
     for delay in 0 60 300 900; do
-        [ "$delay" -gt 0 ] && sleep "$delay"
+        [ "$delay" -gt 0 ] && {
+            flock -u 9
+            sleep "$delay"
+            flock -x 9
+        }
 
         if git push origin main; then
-            log "SUCCESS: tmpresult.txt pushed"
-            LAST_PUSH=$(date +%s)
-            return 0
+            set_last_push
+            log "SUCCESS: $mode pushed"
+            success=1
+            break
         fi
     done
 
-    log "ERROR: tmpresult.txt push failed"
-    return 1
+    flock -u 9
+
+    if [ "$success" -eq 0 ]; then
+        log "ERROR: $mode push failed"
+        return 1
+    fi
+
+    return 0
 }
 
-push_other_files() {
-    local now wait
-
-    now=$(date +%s)
-    wait=$((MIN_PUSH_INTERVAL - (now - LAST_PUSH)))
-
-    if [ "$wait" -gt 0 ]; then
-        log "Other files waiting ${wait}s"
-        sleep "$wait"
-    fi
-
-    git add -A
-
-    if git diff --cached --quiet; then
-        log "Other files: no changes"
-        return
-    fi
-
-    git commit -m "AutoSync: $(date '+%Y-%m-%d %H:%M:%S')" || return
-
-    for delay in 0 60 300 900; do
-        [ "$delay" -gt 0 ] && sleep "$delay"
-
-        if git push origin main; then
-            log "SUCCESS: other files pushed"
-            LAST_PUSH=$(date +%s)
-            return
-        fi
-    done
-
-    log "ERROR: other files push failed"
+push_tmp() {
+    log "Processing tmpresult.txt"
+    git_commit_push tmp
 }
 
-log "GitHub AutoSync started"
-log "tmpresult debounce: ${TMP_DEBOUNCE}s"
-log "Other files debounce: ${DEBOUNCE}s"
+push_other() {
+    local last now wait
 
-inotifywait -m -r \
-    --exclude '(^|/)\.git(/|$)|Index/github_autosync\.log$' \
-    -e close_write,moved_to,create,delete,delete_self,move \
-    --format '%w%f' "$WATCH_DIR" |
-while IFS= read -r changed_file; do
+    while true; do
+        last=$(get_last_push)
+        now=$(date +%s)
+        wait=$((MIN_PUSH_INTERVAL - (now - last)))
 
-    tmp_seen=0
-    other_seen=0
-
-    if [ "$changed_file" = "$TMP_FILE" ]; then
-        tmp_seen=1
-        debounce=$TMP_DEBOUNCE
-    else
-        other_seen=1
-        debounce=$DEBOUNCE
-    fi
-
-    while IFS= read -r -t "$debounce" next_file; do
-        if [ "$next_file" = "$TMP_FILE" ]; then
-            tmp_seen=1
-        else
-            other_seen=1
+        if [ "$wait" -gt 0 ]; then
+            log "Other files waiting ${wait}s"
+            sleep "$wait"
         fi
+
+        exec 9>"$LOCK_FILE"
+        flock -x 9
+
+        last=$(get_last_push)
+        now=$(date +%s)
+        wait=$((MIN_PUSH_INTERVAL - (now - last)))
+
+        if [ "$wait" -gt 0 ]; then
+            flock -u 9
+            continue
+        fi
+
+        flock -u 9
+        break
     done
 
-    if [ "$tmp_seen" -eq 1 ]; then
+    log "Processing other files"
+    git_commit_push other
+}
+
+watch_tmp() {
+    log "tmpresult watcher started (${TMP_DEBOUNCE}s)"
+
+    inotifywait -m \
+        -e close_write,moved_to \
+        --format '%w%f' "$WATCH_DIR" |
+    while IFS= read -r file; do
+        [ "$file" = "$TMP_FILE" ] || continue
+
+        while IFS= read -r -t "$TMP_DEBOUNCE" next_file; do
+            [ "$next_file" = "$TMP_FILE" ] || continue
+        done
+
         log "Detected tmpresult.txt update"
-        push_tmpresult
-    fi
+        push_tmp
+    done
+}
 
-    if [ "$other_seen" -eq 1 ]; then
+watch_other() {
+    log "Other files watcher started (${OTHER_DEBOUNCE}s)"
+
+    inotifywait -m -r \
+        --exclude '(^|/)\.git(/|$)|Index/github_autosync\.log$|Index/\.github_autosync_last_push$|/tmpresult\.txt$' \
+        -e close_write,moved_to,create,delete,delete_self,move \
+        --format '%w%f' "$WATCH_DIR" |
+    while IFS= read -r file; do
+        while IFS= read -r -t "$OTHER_DEBOUNCE" next_file; do
+            file="$next_file"
+        done
+
         log "Detected other file update"
-        push_other_files
-    fi
-done
+        push_other
+    done
+}
+
+log "GitHub AutoSync starting"
+log "tmpresult debounce: ${TMP_DEBOUNCE}s"
+log "Other files debounce: ${OTHER_DEBOUNCE}s"
+
+watch_tmp &
+TMP_PID=$!
+
+watch_other &
+OTHER_PID=$!
+
+wait "$TMP_PID" "$OTHER_PID"
