@@ -1,34 +1,44 @@
-REV: SO-20261202-213732-cabe79
-=== GLOBAL VALIDATION ===
-Files: 47918
-Modules: 21
+REV: SO-20261202-213824-781364
+=== PREPRODUCTION REGISTRY ===
+404.dll.csv | 903 bytes | 2026-11-27 21:28
+AnalysisRegistry.csv | 2288 bytes | 2026-11-26 14:09
+AnalysisRegistry.csv.pre_0007 | 1246 bytes | 2026-11-26 11:18
+AnalysisRegistry.csv.pre_0008_0010 | 1629 bytes | 2026-11-26 13:43
+AnalysisRegistry_pre_display_name.csv | 1057 bytes | 2026-11-26 11:02
+Basic.dll.csv | 75809 bytes | 2026-11-27 21:46
+BulkDecompileResults.csv | 11351533 bytes | 2026-11-28 01:45
+BulkDecompileSmokeTestResults.csv | 576 bytes | 2026-11-27 23:26
+ClientA_FullInventory.csv | 1443 bytes | 2026-11-27 16:54
+ClientA_FunctionCatalog.backup_20261127_201551.csv | 614256 bytes | 2026-11-27 15:25
+ClientA_FunctionCatalog.backup_20261127_222010.csv | 524467 bytes | 2026-11-27 20:15
+ClientA_FunctionCatalog.backup_20261128_014925.csv | 4705114 bytes | 2026-11-27 22:08
+ClientA_FunctionCatalog.csv | 4561356 bytes | 2026-11-28 01:47
+ClientA_FunctionCatalog.csv.pre_004377c8 | 614200 bytes | 2026-11-27 15:24
+ClientA_FunctionCatalog.csv.pre_launcher_sync | 609038 bytes | 2026-11-27 00:28
+ClientA_FunctionCatalog_DECOMPILE_PREVIEW.csv | 4561356 bytes | 2026-11-28 01:47
+ClientA_FunctionCatalog_MERGED_PREVIEW.csv | 4705114 bytes | 2026-11-27 22:08
+ClientA_FunctionClassification.csv | 6526141 bytes | 2026-11-28 21:55
+DataManager.dll.csv | 20792 bytes | 2026-11-27 21:59
+FxTool.dll.csv | 295962 bytes | 2026-11-27 21:59
+IJL15.DLL.csv | 44155 bytes | 2026-11-27 22:00
+InsBig5.dll.csv | 10342 bytes | 2026-11-27 22:00
+InsGB.dll.csv | 9966 bytes | 2026-11-27 22:00
+MSVCP60.DLL.csv | 312092 bytes | 2026-11-27 22:00
+MissionK.dll.csv | 180225 bytes | 2026-11-27 22:01
+NetThread.dll.csv | 44963 bytes | 2026-11-27 22:01
+NiAnimation11VC60.dll.csv | 214962 bytes | 2026-11-27 22:01
+NiCollision11VC60.dll.csv | 80052 bytes | 2026-11-27 22:01
+NiDX8Renderer11VC60.dll.csv | 330324 bytes | 2026-11-27 22:02
+NiMain11VC60.dll.csv | 428185 bytes | 2026-11-27 22:02
+NiOldParticle11VC60.dll.csv | 50498 bytes | 2026-11-27 22:02
+NiParticle11VC60.dll.csv | 134615 bytes | 2026-11-27 22:03
+NiSystem11VC60.dll.csv | 19112 bytes | 2026-11-27 22:03
+ShaoLin.exe.csv | 2460118 bytes | 2026-11-27 21:49
+ShaoLinLogin.exe.csv | 610729 bytes | 2026-11-27 22:03
+UIBase.dll.csv | 125737 bytes | 2026-11-27 22:03
+libmySQL.dll.csv | 71952 bytes | 2026-11-27 22:04
 
-=== STRUCTURE COUNTS ===
-BODY_BRACES_PRESENT: 47918
-SIGNATURE_PATTERN_FOUND: 47918
-
-=== FILES BY MODULE ===
-404.dll: 8
-Basic.dll: 726
-DataManager.dll: 175
-FxTool.dll: 2753
-IJL15.DLL: 417
-InsBig5.dll: 94
-InsGB.dll: 94
-MSVCP60.DLL: 2821
-MissionK.dll: 1601
-NetThread.dll: 395
-NiAnimation11VC60.dll: 1646
-NiCollision11VC60.dll: 612
-NiDX8Renderer11VC60.dll: 2427
-NiMain11VC60.dll: 3556
-NiOldParticle11VC60.dll: 378
-NiParticle11VC60.dll: 1046
-NiSystem11VC60.dll: 155
-ShaoLin.exe: 22123
-ShaoLinLogin.exe: 5077
-UIBase.dll: 1171
-libmySQL.dll: 643
-
-=== ANOMALIES (MAX 20) ===
-NONE
+=== CHATGPT EXCHANGE INDEX ===
+.github_autosync_last_push | 11 bytes | 2026-12-02 21:37
+filelist.json | 518 bytes | 2026-12-02 18:33
+github_autosync.log | 2379 bytes | 2026-12-02 21:37
