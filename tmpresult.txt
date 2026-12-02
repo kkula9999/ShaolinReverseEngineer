@@ -1,23 +1,37 @@
-REV: SO-20261202-212656-b9b2b2
-=== FUNCTION METADATA ===
-Module: ShaoLin.exe
-Function Key: SO-CA-ShaoLin.exe-0040100f
-Function: thunk_FUN_006596cd
-Address: 0040100f
-Size: 5
+REV: SO-20261202-212747-bc05ac
+=== GLOBAL VALIDATION ===
+Files: 47918
+Modules: 1
 
-=== SIGNATURE ===
-void __fastcall thunk_FUN_006596cd(int param_1)
+=== STRUCTURE COUNTS ===
+MISSING_METADATA: 47918
+BODY_BRACES_PRESENT: 47918
+SIGNATURE_PATTERN_FOUND: 47918
 
-=== FUNCTION CALLS ===
-1: CGUIImage::SetNextRect
+=== FILES BY MODULE ===
+MISSING: 47918
 
-=== PARAMETER MEMORY OFFSETS ===
-0x1ff8, 0x205c
+=== ANOMALIES (MAX 20) ===
+MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-10001000.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-10001020.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-1000109b.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-100056ee.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-100056f4.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-100056fa.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-100057a5.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-10005842.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001000.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001020.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001050.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001060.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001090.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-100010b0.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-100010d0.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-100010f0.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001110.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001130.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001150.txt
+MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001170.txt
 
-=== STRING LITERALS ===
+=== SIGNATURE PATTERN SAMPLES (MAX 10) ===
 NONE
-
-=== BODY STATISTICS ===
-Source characters: 313
-Source lines: 16
