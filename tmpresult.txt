@@ -1,28 +1,59 @@
-REV: SO-20261202-212340-ac7a2b
-=== OUTPUT INTEGRITY ===
-404.dll {'SUCCESS': 8}
-Basic.dll {'SUCCESS': 726}
-DataManager.dll {'SUCCESS': 175}
-FxTool.dll {'SUCCESS': 2753}
-IJL15.DLL {'SUCCESS': 417}
-InsBig5.dll {'SUCCESS': 94}
-InsGB.dll {'SUCCESS': 94}
-MSVCP60.DLL {'SUCCESS': 2821}
-MissionK.dll {'SUCCESS': 1601}
-NetThread.dll {'SUCCESS': 395}
-NiAnimation11VC60.dll {'SUCCESS': 1646}
-NiCollision11VC60.dll {'SUCCESS': 612}
-NiDX8Renderer11VC60.dll {'SUCCESS': 2427}
-NiMain11VC60.dll {'SUCCESS': 3556}
-NiOldParticle11VC60.dll {'SUCCESS': 378}
-NiParticle11VC60.dll {'SUCCESS': 1046}
-NiSystem11VC60.dll {'SUCCESS': 155}
-ShaoLin.exe {'SUCCESS': 22123}
-ShaoLinLogin.exe {'SUCCESS': 5077, 'FAILED': 1}
-UIBase.dll {'SUCCESS': 1171}
-libmySQL.dll {'SUCCESS': 643}
+REV: SO-20261202-212422-c78efc
+=== OUTPUT SIZE BY MODULE ===
+404.dll: count=8, min=289, median=825, max=39381, total=44530
+Basic.dll: count=726, min=284, median=544, max=18914, total=544621
+DataManager.dll: count=175, min=296, median=557, max=7053, total=191454
+FxTool.dll: count=2753, min=286, median=559, max=12097, total=2124628
+IJL15.DLL: count=417, min=305, median=1471, max=49121, total=1974520
+InsBig5.dll: count=94, min=296, median=1004, max=9352, total=142258
+InsGB.dll: count=94, min=292, median=1000, max=9348, total=141882
+MSVCP60.DLL: count=2821, min=288, median=736, max=30555, total=3088360
+MissionK.dll: count=1601, min=290, median=527, max=19011, total=1464211
+NetThread.dll: count=395, min=301, median=577, max=61763, total=402632
+NiAnimation11VC60.dll: count=1646, min=327, median=886, max=31346, total=2242806
+NiCollision11VC60.dll: count=612, min=327, median=1137, max=62850, total=1463414
+NiDX8Renderer11VC60.dll: count=2427, min=313, median=737, max=44913, total=2984522
+NiMain11VC60.dll: count=3556, min=317, median=752, max=26621, total=3973166
+NiOldParticle11VC60.dll: count=378, min=331, median=691, max=13208, total=426393
+NiParticle11VC60.dll: count=1046, min=307, median=775, max=12708, total=1239012
+NiSystem11VC60.dll: count=155, min=302, median=629, max=4004, total=112883
+ShaoLin.exe: count=22123, min=288, median=424, max=187983, total=21809955
+ShaoLinLogin.exe: count=5077, min=298, median=512, max=58470, total=5708874
+UIBase.dll: count=1171, min=295, median=631, max=29233, total=1316516
+libmySQL.dll: count=643, min=290, median=822, max=17012, total=872639
 
-=== TOTALS ===
-{'SUCCESS': 47918, 'FAILED': 1}
+=== EMPTY OUTPUTS === 0
 
-=== MISSING OUTPUT SAMPLE ===
+=== OUTPUTS UNDER 100 BYTES === 0
+
+=== SAMPLE OUTPUT CONTENT ===
+
+--- ShaoLin.exe @ 0040100f ---
+ShaolinOnline - Bulk Decompiler
+================================
+Script Version: 1.1
+Client: ClientA
+Program: ShaoLin.exe
+Function Key: SO-CA-ShaoLin.exe-0040100f
+Function: thunk_FUN_006596cd
+Address: 0040100f
+
+--- ShaoLinLogin.exe @ 0040100a ---
+ShaolinOnline - Bulk Decompiler
+================================
+Script Version: 1.1
+Client: ClientA
+Program: ShaoLinLogin.exe
+Function Key: SO-CA-ShaoLinLogin.exe-0040100a
+Function: thunk_FUN_0041a8f0
+Address: 0040100a
+
+--- NetThread.dll @ 10001000 ---
+ShaolinOnline - Bulk Decompiler
+================================
+Script Version: 1.1
+Client: ClientA
+Program: NetThread.dll
+Function Key: SO-CA-NetThread.dll-10001000
+Function: CPackError
+Address: 10001000
