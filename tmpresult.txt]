@@ -1,0 +1,25 @@
+ShaolinOnline - Bulk Decompiler
+================================
+Script Version: 1.1
+Client: ClientA
+Program: ShaoLin.exe
+Function Key: SO-CA-ShaoLin.exe-0040100f
+Function: thunk_FUN_006596cd
+Address: 0040100f
+Size: 5
+================================
+
+
+void __fastcall thunk_FUN_006596cd(int param_1)
+
+{
+  if (*(int *)(param_1 + 0x205c) < 0) {
+    *(undefined4 *)(param_1 + 0x205c) = 0;
+  }
+  if ((*(int *)(param_1 + 0x1ff8) != 0) && (*(int *)(param_1 + 0x205c) % 3 == 0)) {
+    CGUIImage::SetNextRect(*(CGUIImage **)(param_1 + 0x1ff8),1,true);
+  }
+  return;
+}
+
+
