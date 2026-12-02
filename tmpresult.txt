@@ -1,7 +1,8 @@
-REV: SO-20261202-213851-a6d088
+REV: SO-20261202-213915-f14782
 
 ======================================================================
 FILE: ClientA_FunctionCatalog.csv
+PATH: ClientA_FunctionCatalog.csv
 SIZE: 4,561,356 bytes
 COLUMNS: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
 ROW 1:
@@ -37,6 +38,7 @@ ROW 3:
 
 ======================================================================
 FILE: ClientA_FunctionClassification.csv
+PATH: ClientA_FunctionClassification.csv
 SIZE: 6,526,141 bytes
 COLUMNS: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Primary Category', 'Secondary Category', 'Confidence', 'Classification Method', 'Evidence', 'Review Status', 'Notes', 'Last Updated']
 ROW 1:
@@ -93,11 +95,117 @@ ROW 3:
 
 ======================================================================
 FILE: ShaoLin.exe.csv
-Traceback (most recent call last):
-  File "/home/ken/ShaolinOnline/working/ChatGPT_Exchange/Scripts/InspectExistingIndexes.py", line 20, in <module>
-    print(f"SIZE: {path.stat().st_size:,} bytes")
-                   ~~~~~~~~~^^
-  File "/usr/lib/python3.14/pathlib/__init__.py", line 655, in stat
-    return os.stat(self, follow_symlinks=follow_symlinks)
-           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-FileNotFoundError: [Errno 2] No such file or directory: '/home/ken/ShaolinOnline/environments/PreProduction/registry/ShaoLin.exe.csv'
+PATH: FunctionCatalogParts/ShaoLin.exe.csv
+SIZE: 2,460,118 bytes
+COLUMNS: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
+ROW 1:
+  Function Key: SO-CA-ShaoLin.exe-0040100f
+  Client: Client A
+  Module: ShaoLin.exe
+  Ghidra Name: thunk_FUN_006596cd
+  Address: 0040100f
+  Size: 5
+  Is Thunk: true
+  Decompile Status: Discovered
+  Export File: 
+ROW 2:
+  Function Key: SO-CA-ShaoLin.exe-00401014
+  Client: Client A
+  Module: ShaoLin.exe
+  Ghidra Name: thunk_FUN_0060d500
+  Address: 00401014
+  Size: 5
+  Is Thunk: true
+  Decompile Status: Discovered
+  Export File: 
+ROW 3:
+  Function Key: SO-CA-ShaoLin.exe-00401019
+  Client: Client A
+  Module: ShaoLin.exe
+  Ghidra Name: thunk_FUN_0043e6b0
+  Address: 00401019
+  Size: 5
+  Is Thunk: true
+  Decompile Status: Discovered
+  Export File: 
+
+======================================================================
+FILE: NetThread.dll.csv
+PATH: FunctionCatalogParts/NetThread.dll.csv
+SIZE: 44,963 bytes
+COLUMNS: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
+ROW 1:
+  Function Key: SO-CA-NetThread.dll-10001000
+  Client: Client A
+  Module: NetThread.dll
+  Ghidra Name: CPackError
+  Address: 10001000
+  Size: 24
+  Is Thunk: false
+  Decompile Status: Discovered
+  Export File: 
+ROW 2:
+  Function Key: SO-CA-NetThread.dll-10001020
+  Client: Client A
+  Module: NetThread.dll
+  Ghidra Name: operator=
+  Address: 10001020
+  Size: 26
+  Is Thunk: false
+  Decompile Status: Discovered
+  Export File: 
+ROW 3:
+  Function Key: SO-CA-NetThread.dll-10001040
+  Client: Client A
+  Module: NetThread.dll
+  Ghidra Name: CNetCodeTrans
+  Address: 10001040
+  Size: 23
+  Is Thunk: false
+  Decompile Status: Discovered
+  Export File: 
+
+======================================================================
+FILE: AnalysisRegistry.csv
+PATH: AnalysisRegistry.csv
+SIZE: 2,288 bytes
+COLUMNS: ['Analysis ID', 'Client', 'Client Display Name', 'Module', 'Function', 'Ghidra Name', 'Address', 'Size', 'Export Status', 'Analysis Date', 'Analysis Time AWST', 'Export File']
+ROW 1:
+  Analysis ID: SO-CA-NT-0001
+  Client: Client A
+  Client Display Name: Client A (少林傳奇改)
+  Module: NetThread.dll
+  Function: CPackage::CheckVersion
+  Ghidra Name: CheckVersion
+  Address: 0x1000BA6B
+  Size: 117
+  Export Status: Exported
+  Analysis Date: 2026-11-26
+  Analysis Time AWST: 10:59:54
+  Export File: ClientA_NetThread_CPackage_CheckVersion_1000ba6b.txt
+ROW 2:
+  Analysis ID: SO-CA-NT-0002
+  Client: Client A
+  Client Display Name: Client A (少林傳奇改)
+  Module: NetThread.dll
+  Function: CProtocol::Read
+  Ghidra Name: Read
+  Address: 0x10006C13
+  Size: 788
+  Export Status: Exported
+  Analysis Date: 2026-11-26
+  Analysis Time AWST: 10:59:54
+  Export File: ClientA_NetThread_CProtocol_Read_10006c13.txt
+ROW 3:
+  Analysis ID: SO-CA-NT-0003
+  Client: Client A
+  Client Display Name: Client A (少林傳奇改)
+  Module: NetThread.dll
+  Function: CPackage::VerifyCheckSum
+  Ghidra Name: VerifyCheckSum
+  Address: 0x1000BAE0
+  Size: 1023
+  Export Status: Exported
+  Analysis Date: 2026-11-26
+  Analysis Time AWST: 10:59:54
+  Export File: ClientA_NetThread_CPackage_VerifyCheckSum_1000bae0.txt
