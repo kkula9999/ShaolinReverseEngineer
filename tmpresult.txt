@@ -1,44 +1,103 @@
-REV: SO-20261202-213824-781364
-=== PREPRODUCTION REGISTRY ===
-404.dll.csv | 903 bytes | 2026-11-27 21:28
-AnalysisRegistry.csv | 2288 bytes | 2026-11-26 14:09
-AnalysisRegistry.csv.pre_0007 | 1246 bytes | 2026-11-26 11:18
-AnalysisRegistry.csv.pre_0008_0010 | 1629 bytes | 2026-11-26 13:43
-AnalysisRegistry_pre_display_name.csv | 1057 bytes | 2026-11-26 11:02
-Basic.dll.csv | 75809 bytes | 2026-11-27 21:46
-BulkDecompileResults.csv | 11351533 bytes | 2026-11-28 01:45
-BulkDecompileSmokeTestResults.csv | 576 bytes | 2026-11-27 23:26
-ClientA_FullInventory.csv | 1443 bytes | 2026-11-27 16:54
-ClientA_FunctionCatalog.backup_20261127_201551.csv | 614256 bytes | 2026-11-27 15:25
-ClientA_FunctionCatalog.backup_20261127_222010.csv | 524467 bytes | 2026-11-27 20:15
-ClientA_FunctionCatalog.backup_20261128_014925.csv | 4705114 bytes | 2026-11-27 22:08
-ClientA_FunctionCatalog.csv | 4561356 bytes | 2026-11-28 01:47
-ClientA_FunctionCatalog.csv.pre_004377c8 | 614200 bytes | 2026-11-27 15:24
-ClientA_FunctionCatalog.csv.pre_launcher_sync | 609038 bytes | 2026-11-27 00:28
-ClientA_FunctionCatalog_DECOMPILE_PREVIEW.csv | 4561356 bytes | 2026-11-28 01:47
-ClientA_FunctionCatalog_MERGED_PREVIEW.csv | 4705114 bytes | 2026-11-27 22:08
-ClientA_FunctionClassification.csv | 6526141 bytes | 2026-11-28 21:55
-DataManager.dll.csv | 20792 bytes | 2026-11-27 21:59
-FxTool.dll.csv | 295962 bytes | 2026-11-27 21:59
-IJL15.DLL.csv | 44155 bytes | 2026-11-27 22:00
-InsBig5.dll.csv | 10342 bytes | 2026-11-27 22:00
-InsGB.dll.csv | 9966 bytes | 2026-11-27 22:00
-MSVCP60.DLL.csv | 312092 bytes | 2026-11-27 22:00
-MissionK.dll.csv | 180225 bytes | 2026-11-27 22:01
-NetThread.dll.csv | 44963 bytes | 2026-11-27 22:01
-NiAnimation11VC60.dll.csv | 214962 bytes | 2026-11-27 22:01
-NiCollision11VC60.dll.csv | 80052 bytes | 2026-11-27 22:01
-NiDX8Renderer11VC60.dll.csv | 330324 bytes | 2026-11-27 22:02
-NiMain11VC60.dll.csv | 428185 bytes | 2026-11-27 22:02
-NiOldParticle11VC60.dll.csv | 50498 bytes | 2026-11-27 22:02
-NiParticle11VC60.dll.csv | 134615 bytes | 2026-11-27 22:03
-NiSystem11VC60.dll.csv | 19112 bytes | 2026-11-27 22:03
-ShaoLin.exe.csv | 2460118 bytes | 2026-11-27 21:49
-ShaoLinLogin.exe.csv | 610729 bytes | 2026-11-27 22:03
-UIBase.dll.csv | 125737 bytes | 2026-11-27 22:03
-libmySQL.dll.csv | 71952 bytes | 2026-11-27 22:04
+REV: SO-20261202-213851-a6d088
 
-=== CHATGPT EXCHANGE INDEX ===
-.github_autosync_last_push | 11 bytes | 2026-12-02 21:37
-filelist.json | 518 bytes | 2026-12-02 18:33
-github_autosync.log | 2379 bytes | 2026-12-02 21:37
+======================================================================
+FILE: ClientA_FunctionCatalog.csv
+SIZE: 4,561,356 bytes
+COLUMNS: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
+ROW 1:
+  Function Key: SO-CA-404.dll-10001000
+  Client: Client A
+  Module: 404.dll
+  Ghidra Name: FUN_10001000
+  Address: 10001000
+  Size: 21
+  Is Thunk: false
+  Decompile Status: SUCCESS
+  Export File: 
+ROW 2:
+  Function Key: SO-CA-404.dll-10001020
+  Client: Client A
+  Module: 404.dll
+  Ghidra Name: StringTable_LoadString
+  Address: 10001020
+  Size: 123
+  Is Thunk: false
+  Decompile Status: SUCCESS
+  Export File: 
+ROW 3:
+  Function Key: SO-CA-404.dll-1000109b
+  Client: Client A
+  Module: 404.dll
+  Ghidra Name: FUN_1000109b
+  Address: 1000109b
+  Size: 18003
+  Is Thunk: false
+  Decompile Status: SUCCESS
+  Export File: 
+
+======================================================================
+FILE: ClientA_FunctionClassification.csv
+SIZE: 6,526,141 bytes
+COLUMNS: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Primary Category', 'Secondary Category', 'Confidence', 'Classification Method', 'Evidence', 'Review Status', 'Notes', 'Last Updated']
+ROW 1:
+  Function Key: SO-CA-404.dll-10001000
+  Client: Client A
+  Module: 404.dll
+  Ghidra Name: FUN_10001000
+  Address: 10001000
+  Size: 21
+  Is Thunk: false
+  Decompile Status: SUCCESS
+  Primary Category: UNCLASSIFIED
+  Secondary Category: 
+  Confidence: 0
+  Classification Method: NOT_CLASSIFIED
+  Evidence: 
+  Review Status: PENDING
+  Notes: 
+  Last Updated: 
+ROW 2:
+  Function Key: SO-CA-404.dll-10001020
+  Client: Client A
+  Module: 404.dll
+  Ghidra Name: StringTable_LoadString
+  Address: 10001020
+  Size: 123
+  Is Thunk: false
+  Decompile Status: SUCCESS
+  Primary Category: UNCLASSIFIED
+  Secondary Category: 
+  Confidence: 0
+  Classification Method: NOT_CLASSIFIED
+  Evidence: 
+  Review Status: PENDING
+  Notes: 
+  Last Updated: 
+ROW 3:
+  Function Key: SO-CA-404.dll-1000109b
+  Client: Client A
+  Module: 404.dll
+  Ghidra Name: FUN_1000109b
+  Address: 1000109b
+  Size: 18003
+  Is Thunk: false
+  Decompile Status: SUCCESS
+  Primary Category: UNCLASSIFIED
+  Secondary Category: 
+  Confidence: 0
+  Classification Method: NOT_CLASSIFIED
+  Evidence: 
+  Review Status: PENDING
+  Notes: 
+  Last Updated: 
+
+======================================================================
+FILE: ShaoLin.exe.csv
+Traceback (most recent call last):
+  File "/home/ken/ShaolinOnline/working/ChatGPT_Exchange/Scripts/InspectExistingIndexes.py", line 20, in <module>
+    print(f"SIZE: {path.stat().st_size:,} bytes")
+                   ~~~~~~~~~^^
+  File "/usr/lib/python3.14/pathlib/__init__.py", line 655, in stat
+    return os.stat(self, follow_symlinks=follow_symlinks)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ken/ShaolinOnline/environments/PreProduction/registry/ShaoLin.exe.csv'
