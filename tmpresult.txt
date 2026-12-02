@@ -1,27 +1,28 @@
+REV: SO-20261202-212340-ac7a2b
+=== OUTPUT INTEGRITY ===
+404.dll {'SUCCESS': 8}
+Basic.dll {'SUCCESS': 726}
+DataManager.dll {'SUCCESS': 175}
+FxTool.dll {'SUCCESS': 2753}
+IJL15.DLL {'SUCCESS': 417}
+InsBig5.dll {'SUCCESS': 94}
+InsGB.dll {'SUCCESS': 94}
+MSVCP60.DLL {'SUCCESS': 2821}
+MissionK.dll {'SUCCESS': 1601}
+NetThread.dll {'SUCCESS': 395}
+NiAnimation11VC60.dll {'SUCCESS': 1646}
+NiCollision11VC60.dll {'SUCCESS': 612}
+NiDX8Renderer11VC60.dll {'SUCCESS': 2427}
+NiMain11VC60.dll {'SUCCESS': 3556}
+NiOldParticle11VC60.dll {'SUCCESS': 378}
+NiParticle11VC60.dll {'SUCCESS': 1046}
+NiSystem11VC60.dll {'SUCCESS': 155}
+ShaoLin.exe {'SUCCESS': 22123}
+ShaoLinLogin.exe {'SUCCESS': 5077, 'FAILED': 1}
+UIBase.dll {'SUCCESS': 1171}
+libmySQL.dll {'SUCCESS': 643}
 
-=== ClientA_FunctionCatalog_DECOMPILE_PREVIEW.csv ===
-Rows: 47923
-Columns: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
-{'Function Key': 'SO-CA-404.dll-10001000', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_10001000', 'Address': '10001000', 'Size': '21', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-10001020', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'StringTable_LoadString', 'Address': '10001020', 'Size': '123', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-1000109b', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_1000109b', 'Address': '1000109b', 'Size': '18003', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-100056ee', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'strcpy', 'Address': '100056ee', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'SUCCESS', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-100056f4', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'strlen', 'Address': '100056f4', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'SUCCESS', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-100056fa', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_100056fa', 'Address': '100056fa', 'Size': '171', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-100057a5', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'entry', 'Address': '100057a5', 'Size': '157', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-10005842', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'initterm', 'Address': '10005842', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'SUCCESS', 'Export File': ''}
+=== TOTALS ===
+{'SUCCESS': 47918, 'FAILED': 1}
 
-=== ClientA_FunctionCatalog_MERGED_PREVIEW.csv ===
-Rows: 47923
-Columns: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
-{'Function Key': 'SO-CA-404.dll-10001000', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_10001000', 'Address': '10001000', 'Size': '21', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-10001020', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'StringTable_LoadString', 'Address': '10001020', 'Size': '123', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-1000109b', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_1000109b', 'Address': '1000109b', 'Size': '18003', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-100056ee', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'strcpy', 'Address': '100056ee', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'Discovered', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-100056f4', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'strlen', 'Address': '100056f4', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'Discovered', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-100056fa', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_100056fa', 'Address': '100056fa', 'Size': '171', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-100057a5', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'entry', 'Address': '100057a5', 'Size': '157', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
-{'Function Key': 'SO-CA-404.dll-10005842', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'initterm', 'Address': '10005842', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'Discovered', 'Export File': ''}
-
-=== FAILED FUNCTIONS ===
-{'Function Key': 'SO-CA-ShaoLinLogin.exe-004a2e00', 'Module': 'ShaoLinLogin.exe', 'Address': '004a2e00', 'Status': 'FAILED', 'Attempt': '1', 'Duration': '236', 'Output File': '', 'Timestamp': '2026-11-28 00:39:58', 'Error': 'Low-level Error: Bad instruction count exceeded:\n    ...\n    Instruction at (ram,0x004a2ed2) overlaps instruction at (ram,0x004a2ed0)\n'}
+=== MISSING OUTPUT SAMPLE ===
