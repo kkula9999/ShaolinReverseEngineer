@@ -1,39 +1,27 @@
 
-=== FILE: /home/ken/ShaolinOnline/environments/PreProduction/registry/BulkDecompileResults.csv ===
-COLUMNS: ['Function Key', 'Module', 'Address', 'Status', 'Attempt', 'Duration', 'Output File', 'Timestamp', 'Error']
-TOTAL ROWS: 47919
+=== ClientA_FunctionCatalog_DECOMPILE_PREVIEW.csv ===
+Rows: 47923
+Columns: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
+{'Function Key': 'SO-CA-404.dll-10001000', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_10001000', 'Address': '10001000', 'Size': '21', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-10001020', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'StringTable_LoadString', 'Address': '10001020', 'Size': '123', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-1000109b', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_1000109b', 'Address': '1000109b', 'Size': '18003', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-100056ee', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'strcpy', 'Address': '100056ee', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'SUCCESS', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-100056f4', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'strlen', 'Address': '100056f4', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'SUCCESS', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-100056fa', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_100056fa', 'Address': '100056fa', 'Size': '171', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-100057a5', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'entry', 'Address': '100057a5', 'Size': '157', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-10005842', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'initterm', 'Address': '10005842', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'SUCCESS', 'Export File': ''}
 
- Status COUNTS:
-47918 'SUCCESS'
-1 'FAILED'
+=== ClientA_FunctionCatalog_MERGED_PREVIEW.csv ===
+Rows: 47923
+Columns: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
+{'Function Key': 'SO-CA-404.dll-10001000', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_10001000', 'Address': '10001000', 'Size': '21', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-10001020', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'StringTable_LoadString', 'Address': '10001020', 'Size': '123', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-1000109b', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_1000109b', 'Address': '1000109b', 'Size': '18003', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-100056ee', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'strcpy', 'Address': '100056ee', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'Discovered', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-100056f4', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'strlen', 'Address': '100056f4', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'Discovered', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-100056fa', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'FUN_100056fa', 'Address': '100056fa', 'Size': '171', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-100057a5', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'entry', 'Address': '100057a5', 'Size': '157', 'Is Thunk': 'false', 'Decompile Status': 'Discovered', 'Export File': ''}
+{'Function Key': 'SO-CA-404.dll-10005842', 'Client': 'Client A', 'Module': '404.dll', 'Ghidra Name': 'initterm', 'Address': '10005842', 'Size': '6', 'Is Thunk': 'true', 'Decompile Status': 'Discovered', 'Export File': ''}
 
-PLANNED/DECOMP MATCHES: 47918
-{'Function Key': 'SO-CA-ShaoLin.exe-0040100f', 'Module': 'ShaoLin.exe', 'Address': '0040100f', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '317', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-0040100f.txt', 'Timestamp': '2026-11-27 23:29:13', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401014', 'Module': 'ShaoLin.exe', 'Address': '00401014', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '23', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401014.txt', 'Timestamp': '2026-11-27 23:29:13', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401019', 'Module': 'ShaoLin.exe', 'Address': '00401019', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '21', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401019.txt', 'Timestamp': '2026-11-27 23:29:13', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401023', 'Module': 'ShaoLin.exe', 'Address': '00401023', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '20', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401023.txt', 'Timestamp': '2026-11-27 23:29:13', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401028', 'Module': 'ShaoLin.exe', 'Address': '00401028', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '70', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401028.txt', 'Timestamp': '2026-11-27 23:29:13', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401037', 'Module': 'ShaoLin.exe', 'Address': '00401037', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '127', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401037.txt', 'Timestamp': '2026-11-27 23:29:14', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401041', 'Module': 'ShaoLin.exe', 'Address': '00401041', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '228', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401041.txt', 'Timestamp': '2026-11-27 23:29:14', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401046', 'Module': 'ShaoLin.exe', 'Address': '00401046', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '111', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401046.txt', 'Timestamp': '2026-11-27 23:29:14', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401050', 'Module': 'ShaoLin.exe', 'Address': '00401050', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '80', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401050.txt', 'Timestamp': '2026-11-27 23:29:14', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401055', 'Module': 'ShaoLin.exe', 'Address': '00401055', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '30', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401055.txt', 'Timestamp': '2026-11-27 23:29:14', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-0040105a', 'Module': 'ShaoLin.exe', 'Address': '0040105a', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '64', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-0040105a.txt', 'Timestamp': '2026-11-27 23:29:14', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-0040105f', 'Module': 'ShaoLin.exe', 'Address': '0040105f', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '31', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-0040105f.txt', 'Timestamp': '2026-11-27 23:29:14', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401064', 'Module': 'ShaoLin.exe', 'Address': '00401064', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '71', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401064.txt', 'Timestamp': '2026-11-27 23:29:14', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-00401069', 'Module': 'ShaoLin.exe', 'Address': '00401069', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '345', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-00401069.txt', 'Timestamp': '2026-11-27 23:29:15', 'Error': ''}
-{'Function Key': 'SO-CA-ShaoLin.exe-0040106e', 'Module': 'ShaoLin.exe', 'Address': '0040106e', 'Status': 'SUCCESS', 'Attempt': '1', 'Duration': '33', 'Output File': '/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/ClientA/ShaoLin.exe/SO-CA-ShaoLin.exe-0040106e.txt', 'Timestamp': '2026-11-27 23:29:15', 'Error': ''}
-
-=== FILE: /home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog.csv ===
-COLUMNS: ['Function Key', 'Client', 'Module', 'Ghidra Name', 'Address', 'Size', 'Is Thunk', 'Decompile Status', 'Export File']
-TOTAL ROWS: 47923
-
- Decompile Status COUNTS:
-47918 'SUCCESS'
-4 'Exported'
-1 'FAILED'
-
-PLANNED/DECOMP MATCHES: 3
-{'Function Key': 'SO-CA-DataManager.dll-10001419', 'Client': 'Client A', 'Module': 'DataManager.dll', 'Ghidra Name': 'Glo_DeCompressFileToBufffer', 'Address': '10001419', 'Size': '631', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
-{'Function Key': 'SO-CA-DataManager.dll-10005e82', 'Client': 'Client A', 'Module': 'DataManager.dll', 'Ghidra Name': 'Decompress', 'Address': '10005e82', 'Size': '538', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
-{'Function Key': 'SO-CA-DataManager.dll-100071c5', 'Client': 'Client A', 'Module': 'DataManager.dll', 'Ghidra Name': 'DeCompress', 'Address': '100071c5', 'Size': '383', 'Is Thunk': 'false', 'Decompile Status': 'SUCCESS', 'Export File': ''}
+=== FAILED FUNCTIONS ===
+{'Function Key': 'SO-CA-ShaoLinLogin.exe-004a2e00', 'Module': 'ShaoLinLogin.exe', 'Address': '004a2e00', 'Status': 'FAILED', 'Attempt': '1', 'Duration': '236', 'Output File': '', 'Timestamp': '2026-11-28 00:39:58', 'Error': 'Low-level Error: Bad instruction count exceeded:\n    ...\n    Instruction at (ram,0x004a2ed2) overlaps instruction at (ram,0x004a2ed0)\n'}
