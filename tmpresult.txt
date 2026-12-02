@@ -1,224 +1,199 @@
-REV: SO-20261202-210927-2ac069
-/home/ken/ShaolinOnline/working/Client_A/Shaolintest_kai_20150318/Data/scene/g0021-1PLANT02.tg_
-/home/ken/ShaolinOnline/environments/Production/analysis-output/Decompile_LauncherHelper.log
-/home/ken/ShaolinOnline/environments/Production/analysis-output/Decompile_LauncherHelper2.log
-/home/ken/ShaolinOnline/environments/Production/analysis-output/Decompile_Launcher_0040d8dc.log
-/home/ken/ShaolinOnline/environments/Production/scripts/DecompileLauncherFunction.java
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre_live_0008_0010
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre_pending_filter
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre_txt_attempt
-/home/ken/ShaolinOnline/environments/Production/scripts/InspectTargetFunction.java
-/home/ken/ShaolinOnline/environments/Production/scripts/DecompileLauncherAppend.java
-/home/ken/ShaolinOnline/environments/Production/scripts/DecompileFunction.java.pre_clientid
-/home/ken/ShaolinOnline/environments/Production/scripts/DecompileFunction.java.pre_v2
-/home/ken/ShaolinOnline/environments/Production/scripts/DecompileFunction.java
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre-fix
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre_registry_attempt
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre_dry_run_0008_0010
-/home/ken/ShaolinOnline/environments/Production/scripts/InventoryFunctions.java
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.transaction_protected
-/home/ken/ShaolinOnline/environments/Production/scripts/FindFunctionCallers.java
-/home/ken/ShaolinOnline/environments/Production/scripts/BatchExportFunctions.java
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java
-/home/ken/ShaolinOnline/environments/Production/scripts/DecompileLauncherHelper.java
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre_zero_pending_handling
-/home/ken/ShaolinOnline/environments/Production/scripts/DecompileVerifyCheckSum.java
-/home/ken/ShaolinOnline/environments/Production/scripts/BuildFunctionCatalog.java
-/home/ken/ShaolinOnline/environments/Production/scripts/DecompileRead.java
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre_live_export
-/home/ken/ShaolinOnline/environments/Production/scripts/DecompileLauncherHelper2.java
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre_rollback
-/home/ken/ShaolinOnline/environments/Production/scripts/RegistryExportFunctions.java.pre_crash_detection
-/home/ken/ShaolinOnline/environments/Production/registry/ClientA_FunctionCatalog.csv.pre_launcher_sync
-/home/ken/ShaolinOnline/environments/Production/registry/ClientA_FunctionCatalog.csv.pre_004377c8
-/home/ken/ShaolinOnline/environments/Production/registry/ClientA_FunctionCatalog.csv
-/home/ken/ShaolinOnline/environments/Production/logs/BuildFunctionCatalog.log
-/home/ken/ShaolinOnline/environments/Production/logs/DecompileLauncherAppend.log
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/Decompile_LauncherHelper.log
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/Decompile_LauncherHelper2.log
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/Decompile_Launcher_0040d8dc.log
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/IsolatedSmokeTest_20261201/ClientA_FunctionCatalog.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-output/BulkDecompile/LoginFunctionTest_20261201/ClientA_FunctionCatalog.csv
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/MapUnmappedCallsToObjdumpFunctions.py
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/BulkDecompileFunctions.java.v1_initial_backup
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegParent.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectCaseTargetFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectLoginFunctionCallers.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileLauncherFunction.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre_live_0008_0010
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectCandidateFunctionEnds.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/ExpandLoginFunctionBody.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RecoverMissingCandidateFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegBufferInit.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegProcess.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/ExportTopShaoLinAPIHotspotDecompiles.py
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectPostFunctionRegion.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectFunctionBodyRanges.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre_pending_filter
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegSegmentReader.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/BulkDecompileFunctions_v1_2.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre_txt_attempt
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectBitstreamCallerFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileLoginResourceFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectTargetFunction.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileLauncherAppend.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/ExportFunctionAddresses.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegAllocPaths.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileImageHeaderParser.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileFunction.java.pre_clientid
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/GlobalFunctionRelationshipAnalyzer_v2.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegBlockHelper.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileImageDimensionCandidates.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileFunction.java.pre_v2
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/BulkDecompileFunctions.java.v1_pre_safetyfix_backup
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileFunction.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre-fix
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectFunctionControlFlow.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegDecoderVariant.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegDecoderInit.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileImageContext.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre_registry_attempt
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegMemoryAllocator.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre_dry_run_0008_0010
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileNetThreadCoreParser.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InventoryFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.transaction_protected
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/FindFunctionCallers.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileImageDimensionWriters.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileFunction_PreProduction.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/AuditLoginFunctionCoverage.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectMissingFunctionBoundaries_v2.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegOutput.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectLoginCallerFunctionBoundary.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RunBulkDecompileAll.sh
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/BatchExportFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileLauncherHelper.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectMissingFunctionBoundaries.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre_zero_pending_handling
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RunBulkDecompileRecovery_v1_2.sh
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileVerifyCheckSum.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/BuildFunctionCatalog.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RunBulkDecompileBenchmark.sh.v1_backup
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/BulkDecompileFunctions_v1_1.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/BulkDecompileFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegDecoderPath.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectCandidateFunctionReferences.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileJpegDimensionInit.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/BatchDecompileNetThread.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileRead.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileNetThreadKeyHelpers.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre_live_export
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/GlobalFunctionRelationshipAnalyzer.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/AnalyzeTopShaoLinFunctionAPIs.py
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RunBulkDecompileBenchmark.sh
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/BuildFunctionLevelAPICallGraph.py
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectLoginFunctionTail.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/ExportProgramFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/GlobalFunctionRelationshipAnalyzer_v2.java.bak_prepatch
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileImageHelper.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileLauncherHelper2.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileWrappers.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/VerifyRecoveredCandidateFunctions.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectRecoveredFunctionControlFlow_v2.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/InspectRecoveredFunctionControlFlow.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre_rollback
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/GlobalFunctionRelationshipAnalyzer.java.corrupt_backup_20261129_201545
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/DecompileLoginFunctionBody.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/RegistryExportFunctions.java.pre_crash_detection
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/ExportFunctionXrefs.java
-/home/ken/ShaolinOnline/environments/PreProduction/scripts/VerifyMissingFunctionCandidates.java
-/home/ken/ShaolinOnline/environments/PreProduction/registry/BulkDecompileResults.csv
-/home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog.csv.pre_launcher_sync
-/home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionClassification.csv
-/home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog.backup_20261128_014925.csv
-/home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog.csv.pre_004377c8
-/home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog.backup_20261127_201551.csv
-/home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog_DECOMPILE_PREVIEW.csv
-/home/ken/ShaolinOnline/environments/PreProduction/registry/BulkDecompileSmokeTestResults.csv
-/home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog.csv
-/home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog_MERGED_PREVIEW.csv
-/home/ken/ShaolinOnline/environments/PreProduction/registry/ClientA_FunctionCatalog.backup_20261127_222010.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/ClientA_FunctionCatalog_UpdatePreview_20261127.md
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/libmySQL.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/NiDX8Renderer11VC60.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/MSVCP60.DLL/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/InsBig5.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/DataManager.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/NiSystem11VC60.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/ShaoLinLogin.exe/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/NetThread.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/NetThread.dll/Functions.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/MissionK.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/NiCollision11VC60.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/NiOldParticle11VC60.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/NiParticle11VC60.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/UIBase.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/404.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/ShaoLin.exe/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/IJL15.DLL/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/InsGB.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/FxTool.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/Basic.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/NiMain11VC60.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/GlobalRelationships/NiAnimation11VC60.dll/Functions_v2.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Unmapped_CallSite_Objdump_Functions.txt
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/CrossModuleRelationshipDB/PE_ImportExport/FunctionLevel_API_Call_Summary.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/CrossModuleRelationshipDB/PE_ImportExport/FunctionLevel_API_Calls.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/CrossModuleRelationshipDB/PE_ImportExport/ShaoLinExe_FunctionLevel_API_Calls.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Top30_ShaoLinExe_API_Hotspot_Decompiles.txt
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Top30_ShaoLinFunction_API_Breakdown.txt
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/CrossModuleRelationshipDB/Functions_AllModules.csv
-/home/ken/ShaolinOnline/environments/PreProduction/analysis-results/ClientA_FunctionCatalog_Reconciliation_20261127.md
-/home/ken/ShaolinOnline/environments/PreProduction/logs/InspectMissingFunctionBoundaries.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/RecoverMissingCandidateFunctions.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/InspectCandidateFunctionEnds.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/InspectRecoveredFunctionControlFlow_v2.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/InspectCandidateFunctionReferences.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/BuildFunctionCatalog.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/Inventory/ShaoLinLogin_FunctionAddresses.csv
-/home/ken/ShaolinOnline/environments/PreProduction/logs/FunctionRecoveryTest_OpenCheck.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/InspectMissingFunctionBoundaries_v2.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/DecompileLauncherAppend.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/VerifyMissingFunctionCandidates.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/InspectRecoveredFunctionControlFlow.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/VerifyRecoveredCandidateFunctions.log
-/home/ken/ShaolinOnline/environments/PreProduction/logs/InspectPostFunctionRegion.log
-/home/ken/ShaolinOnline/analysis-output/Decompile_LauncherHelper.log
-/home/ken/ShaolinOnline/analysis-output/Decompile_LauncherHelper2.log
-/home/ken/ShaolinOnline/analysis-output/Decompile_Launcher_0040d8dc.log
-/home/ken/ShaolinOnline/scripts/DecompileLauncherFunction.java
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre_live_0008_0010
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre_pending_filter
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre_txt_attempt
-/home/ken/ShaolinOnline/scripts/InspectTargetFunction.java
-/home/ken/ShaolinOnline/scripts/DecompileLauncherAppend.java
-/home/ken/ShaolinOnline/scripts/DecompileFunction.java.pre_clientid
-/home/ken/ShaolinOnline/scripts/DecompileFunction.java.pre_v2
-/home/ken/ShaolinOnline/scripts/DecompileFunction.java
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre-fix
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre_registry_attempt
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre_dry_run_0008_0010
-/home/ken/ShaolinOnline/scripts/InventoryFunctions.java
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.transaction_protected
-/home/ken/ShaolinOnline/scripts/FindFunctionCallers.java
-/home/ken/ShaolinOnline/scripts/BatchExportFunctions.java
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java
-/home/ken/ShaolinOnline/scripts/DecompileLauncherHelper.java
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre_zero_pending_handling
-/home/ken/ShaolinOnline/scripts/DecompileVerifyCheckSum.java
-/home/ken/ShaolinOnline/scripts/BuildFunctionCatalog.java
-/home/ken/ShaolinOnline/scripts/DecompileRead.java
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre_live_export
-/home/ken/ShaolinOnline/scripts/DecompileLauncherHelper2.java
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre_rollback
-/home/ken/ShaolinOnline/scripts/RegistryExportFunctions.java.pre_crash_detection
-/home/ken/ShaolinOnline/registry/ClientA_FunctionCatalog.csv.pre_launcher_sync
-/home/ken/ShaolinOnline/registry/ClientA_FunctionCatalog.csv.pre_004377c8
-/home/ken/ShaolinOnline/registry/ClientA_FunctionCatalog.csv
-/home/ken/ShaolinOnline/backups/2026-11-26/pre_registry_live_export/RegistryExportFunctions.java
-/home/ken/ShaolinOnline/backups/2026-11-26/DecompileFunction.java
-/home/ken/ShaolinOnline/backups/2026-11-26/BatchExportFunctions.java
-/home/ken/ShaolinOnline/logs/BuildFunctionCatalog.log
-/home/ken/ShaolinOnline/logs/DecompileLauncherAppend.log
-/home/ken/ShaolinOnline/ghidra-projects/ShaolinOnline_ClientA_FunctionRecovery_Test.gpr
+REV: SO-20261202-211233-14cbb8
+=== GitHubAutoSync.sh ===
+195 /home/ken/ShaolinOnline/working/ChatGPT_Exchange/Scripts/GitHubAutoSync.sh
+
+#!/usr/bin/env bash
+
+WATCH_DIR="/home/ken/ShaolinOnline/working/ChatGPT_Exchange"
+LOG_FILE="$WATCH_DIR/Index/github_autosync.log"
+TMP_FILE="$WATCH_DIR/tmpresult.txt"
+LAST_PUSH_FILE="$WATCH_DIR/Index/.github_autosync_last_push"
+LOCK_FILE="/tmp/shaolin_exchange_autosync.lock"
+
+TMP_DEBOUNCE=2
+OTHER_DEBOUNCE=60
+MIN_PUSH_INTERVAL=300
+
+cd "$WATCH_DIR" || exit 1
+
+log() {
+    echo "[$(date '+%F %T')] $*" >> "$LOG_FILE"
+}
+
+if [ ! -d .git ]; then
+    log "ERROR: Git repository not found"
+    exit 1
+fi
+
+if ! command -v inotifywait >/dev/null 2>&1; then
+    log "ERROR: inotify-tools missing"
+    exit 1
+fi
+
+if ! command -v flock >/dev/null 2>&1; then
+    log "ERROR: flock missing"
+    exit 1
+fi
+
+get_last_push() {
+    if [ -f "$LAST_PUSH_FILE" ]; then
+        cat "$LAST_PUSH_FILE"
+    else
+        echo 0
+    fi
+}
+
+set_last_push() {
+    date +%s > "$LAST_PUSH_FILE"
+}
+
+git_commit_push() {
+    local mode="$1"
+    local index_file
+    local success=0
+
+    exec 9>"$LOCK_FILE"
+    flock -x 9
+
+    index_file=$(mktemp)
+
+    GIT_INDEX_FILE="$index_file" git read-tree HEAD || {
+        rm -f "$index_file"
+        flock -u 9
+        return 1
+    }
+
+    if [ "$mode" = "tmp" ]; then
+        GIT_INDEX_FILE="$index_file" git add -- tmpresult.txt
+    else
+        GIT_INDEX_FILE="$index_file" git add -A -- . \
+            ':(exclude)tmpresult.txt' \
+            ':(exclude)Index/github_autosync.log' \
+            ':(exclude)Index/.github_autosync_last_push'
+    fi
+
+    if GIT_INDEX_FILE="$index_file" git diff --cached --quiet; then
+        rm -f "$index_file"
+        log "$mode: no changes"
+        flock -u 9
+        return 0
+    fi
+
+    if ! GIT_INDEX_FILE="$index_file" git commit \
+        -m "AutoSync: $mode $(date '+%Y-%m-%d %H:%M:%S')"; then
+        rm -f "$index_file"
+        flock -u 9
+        return 1
+    fi
+
+    rm -f "$index_file"
+
+    for delay in 0 60 300 900; do
+        [ "$delay" -gt 0 ] && {
+            flock -u 9
+            sleep "$delay"
+            flock -x 9
+        }
+
+        if git push origin main; then
+            set_last_push
+            log "SUCCESS: $mode pushed"
+            success=1
+            break
+        fi
+    done
+
+    flock -u 9
+
+    if [ "$success" -eq 0 ]; then
+        log "ERROR: $mode push failed"
+        return 1
+    fi
+
+    return 0
+}
+
+push_tmp() {
+    log "Processing tmpresult.txt"
+    git_commit_push tmp
+}
+
+push_other() {
+    local last now wait
+
+    while true; do
+        last=$(get_last_push)
+        now=$(date +%s)
+        wait=$((MIN_PUSH_INTERVAL - (now - last)))
+
+        if [ "$wait" -gt 0 ]; then
+            log "Other files waiting ${wait}s"
+            sleep "$wait"
+        fi
+
+        exec 9>"$LOCK_FILE"
+        flock -x 9
+
+        last=$(get_last_push)
+        now=$(date +%s)
+        wait=$((MIN_PUSH_INTERVAL - (now - last)))
+
+        if [ "$wait" -gt 0 ]; then
+            flock -u 9
+            continue
+        fi
+
+        flock -u 9
+        break
+    done
+
+    log "Processing other files"
+    git_commit_push other
+}
+
+watch_tmp() {
+    log "tmpresult watcher started (${TMP_DEBOUNCE}s)"
+
+    inotifywait -m \
+        -e close_write,moved_to \
+        --format '%w%f' "$WATCH_DIR" |
+    while IFS= read -r file; do
+        [ "$file" = "$TMP_FILE" ] || continue
+
+        while IFS= read -r -t "$TMP_DEBOUNCE" next_file; do
+            [ "$next_file" = "$TMP_FILE" ] || continue
+        done
+
+        log "Detected tmpresult.txt update"
+        push_tmp
+    done
+}
+
+watch_other() {
+    log "Other files watcher started (${OTHER_DEBOUNCE}s)"
+
+    inotifywait -m -r \
+        --exclude '(^|/)\.git(/|$)|Index/github_autosync\.log$|Index/\.github_autosync_last_push$|/tmpresult\.txt$' \
+        -e close_write,moved_to,create,delete,delete_self,move \
+        --format '%w%f' "$WATCH_DIR" |
+    while IFS= read -r file; do
+        while IFS= read -r -t "$OTHER_DEBOUNCE" next_file; do
+            file="$next_file"
+        done
+
+        log "Detected other file update"
+        push_other
+    done
+}
+
+log "GitHub AutoSync starting"
+log "tmpresult debounce: ${TMP_DEBOUNCE}s"
+log "Other files debounce: ${OTHER_DEBOUNCE}s"
+
+watch_tmp &
+TMP_PID=$!
+
+watch_other &
+OTHER_PID=$!
+
+wait "$TMP_PID" "$OTHER_PID"
