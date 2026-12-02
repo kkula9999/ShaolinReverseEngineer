@@ -1,181 +1,332 @@
-REV: SO-20261202-2142
-EXIT_CODE: 0
-SCRIPT_SIZE: 1999
-SCRIPT_SHA256: fe38a2c1b7fb478cadb4d091007a27b816916f181b7b04884e643fc25c568b0b
-=== FUNCTION CATALOG ===
-Rows: 47923
-Status: {'SUCCESS': 47918, 'Exported': 4, 'FAILED': 1}
-Modules: 21
+REV: SO-20261202-214544-578531
 
-=== CLASSIFICATION COVERAGE ===
-Rows: 47923
+===========================================================================
+FILE: CrossModuleRelationshipDB/References_AllModules.csv
+SIZE: 185,227,829 bytes
+COLUMNS: ['Source Function Key', 'Source Function', 'Source Function Address', 'Reference From', 'Source Context', 'Reference To', 'Target Context', 'Reference Type', 'Reference Class', 'Operand Index', 'Is Primary', 'Target Function Key', 'Target Function', 'Target Function Address', 'Target Function Offset', 'Target Symbol', 'Target Symbol Type', 'Target Data Type']
+ROW 1:
+  Source Function Key: SO-CA-404.dll-10001000
+  Source Function: FUN_10001000
+  Source Function Address: 10001000
+  Reference From: 10001004
+  Source Context: FUNCTION_INTERIOR
+  Reference To: Stack[0x8]
+  Target Context: STACK
+  Reference Type: READ
+  Reference Class: STACK_REFERENCE
+  Operand Index: 1
+  Is Primary: true
+  Target Function Key: 
+  Target Function: 
+  Target Function Address: 
+  Target Function Offset: 
+  Target Symbol: 
+  Target Symbol Type: 
+  Target Data Type: 
+ROW 2:
+  Source Function Key: SO-CA-404.dll-10001000
+  Source Function: FUN_10001000
+  Source Function Address: 10001000
+  Reference From: 10001007
+  Source Context: FUNCTION_INTERIOR
+  Reference To: Stack[-0x8]
+  Target Context: STACK
+  Reference Type: WRITE
+  Reference Class: STACK_REFERENCE
+  Operand Index: 0
+  Is Primary: true
+  Target Function Key: 
+  Target Function: 
+  Target Function Address: 
+  Target Function Offset: 
+  Target Symbol: 
+  Target Symbol Type: 
+  Target Data Type: 
+ROW 3:
+  Source Function Key: SO-CA-404.dll-10001020
+  Source Function: StringTable_LoadString
+  Source Function Address: 10001020
+  Reference From: 10001025
+  Source Context: FUNCTION_INTERIOR
+  Reference To: 1002b910
+  Target Context: NAMED_DATA
+  Reference Type: READ
+  Reference Class: DATA_REFERENCE
+  Operand Index: 1
+  Is Primary: true
+  Target Function Key: 
+  Target Function: 
+  Target Function Address: 
+  Target Function Offset: 
+  Target Symbol: DAT_1002b910
+  Target Symbol Type: Label
+  Target Data Type: undefined1
 
-Primary Category:
-  UNCLASSIFIED: 47923
+===========================================================================
+FILE: CrossModuleRelationshipDB/PE_ImportExport/CrossModule_API_CallGraph.csv
+SIZE: 953,647 bytes
+COLUMNS: ['Importing Module', 'Imported DLL', 'Exporting Module', 'Imported API', 'Call Count', 'Unique Calling Functions', 'Calling Function Keys']
+ROW 1:
+  Importing Module: 404.dll
+  Imported DLL: MSVCRT.dll
+  Exporting Module: 
+  Imported API: free
+  Call Count: 1
+  Unique Calling Functions: 1
+  Calling Function Keys: SO-CA-404.dll-100056fa
+ROW 2:
+  Importing Module: 404.dll
+  Imported DLL: MSVCRT.dll
+  Exporting Module: 
+  Imported API: malloc
+  Call Count: 1
+  Unique Calling Functions: 1
+  Calling Function Keys: SO-CA-404.dll-100056fa
+ROW 3:
+  Importing Module: Basic.dll
+  Imported DLL: ADVAPI32.dll
+  Exporting Module: 
+  Imported API: RegCloseKey
+  Call Count: 3
+  Unique Calling Functions: 3
+  Calling Function Keys: SO-CA-Basic.dll-10012891;SO-CA-Basic.dll-100128e7;SO-CA-Basic.dll-100129aa
 
-Secondary Category:
-  (EMPTY): 47923
+===========================================================================
+FILE: CrossModuleRelationshipDB/PE_ImportExport/FunctionLevel_API_Calls.csv
+SIZE: 6,312,360 bytes
+COLUMNS: ['Caller Module', 'Caller Function Key', 'Caller Function Name', 'Caller Function Address', 'Imported DLL', 'Exporting Module', 'Imported API', 'Call Site', 'Resolution Status']
+ROW 1:
+  Caller Module: 404.dll
+  Caller Function Key: SO-CA-404.dll-100056fa
+  Caller Function Name: FUN_100056fa
+  Caller Function Address: 100056fa
+  Imported DLL: MSVCRT.dll
+  Exporting Module: 
+  Imported API: malloc
+  Call Site: 10005728
+  Resolution Status: EXTERNAL_OR_UNMATCHED
+ROW 2:
+  Caller Module: 404.dll
+  Caller Function Key: SO-CA-404.dll-100056fa
+  Caller Function Name: FUN_100056fa
+  Caller Function Address: 100056fa
+  Imported DLL: MSVCRT.dll
+  Exporting Module: 
+  Imported API: free
+  Call Site: 10005790
+  Resolution Status: EXTERNAL_OR_UNMATCHED
+ROW 3:
+  Caller Module: Basic.dll
+  Caller Function Key: SO-CA-Basic.dll-10001e36
+  Caller Function Name: ToUpper
+  Caller Function Address: 10001e36
+  Imported DLL: MSVCRT.dll
+  Exporting Module: 
+  Imported API: toupper
+  Call Site: 10001E92
+  Resolution Status: EXTERNAL_OR_UNMATCHED
 
-Classification Method:
-  NOT_CLASSIFIED: 47923
+===========================================================================
+FILE: CrossModuleRelationshipDB/PE_ImportExport/FunctionLevel_API_Call_Summary.csv
+SIZE: 3,089,079 bytes
+COLUMNS: ['Caller Module', 'Caller Function Key', 'Caller Function Name', 'Imported DLL', 'Exporting Module', 'Imported API', 'Resolution Status', 'Call Sites']
+ROW 1:
+  Caller Module: 404.dll
+  Caller Function Key: SO-CA-404.dll-100056fa
+  Caller Function Name: FUN_100056fa
+  Imported DLL: MSVCRT.dll
+  Exporting Module: 
+  Imported API: free
+  Resolution Status: EXTERNAL_OR_UNMATCHED
+  Call Sites: 1
+ROW 2:
+  Caller Module: 404.dll
+  Caller Function Key: SO-CA-404.dll-100056fa
+  Caller Function Name: FUN_100056fa
+  Imported DLL: MSVCRT.dll
+  Exporting Module: 
+  Imported API: malloc
+  Resolution Status: EXTERNAL_OR_UNMATCHED
+  Call Sites: 1
+ROW 3:
+  Caller Module: Basic.dll
+  Caller Function Key: SO-CA-Basic.dll-10001e36
+  Caller Function Name: ToUpper
+  Imported DLL: MSVCRT.dll
+  Exporting Module: 
+  Imported API: toupper
+  Resolution Status: EXTERNAL_OR_UNMATCHED
+  Call Sites: 1
 
-Review Status:
-  PENDING: 47923
+===========================================================================
+FILE: CrossModuleRelationshipDB/ExternalSymbolReferences.csv
+SIZE: 572,428 bytes
+COLUMNS: ['Source Module', 'Target Symbol', 'Target Symbol Type', 'Reference Type', 'Reference Class', 'Reference Count']
+ROW 1:
+  Source Module: 404.dll
+  Target Symbol: _adjust_fdiv
+  Target Symbol Type: Label
+  Reference Type: DATA
+  Reference Class: EXTERNAL_API_REFERENCE
+  Reference Count: 1
+ROW 2:
+  Source Module: 404.dll
+  Target Symbol: free
+  Target Symbol Type: Function
+  Reference Type: COMPUTED_CALL
+  Reference Class: EXTERNAL_API_REFERENCE
+  Reference Count: 1
+ROW 3:
+  Source Module: 404.dll
+  Target Symbol: free
+  Target Symbol Type: Function
+  Reference Type: DATA
+  Reference Class: EXTERNAL_API_REFERENCE
+  Reference Count: 1
 
-=== KEY CONSISTENCY ===
-Catalog keys: 47923
-Classification keys: 47923
-Missing classification: 0
-Extra classification: 0
+===========================================================================
+FILE: CrossModuleRelationshipDB/PE_ImportExport/InternalDLL_Imports.csv
+SIZE: 304,606 bytes
+COLUMNS: ['Importing Module', 'Imported DLL', 'Hint', 'Ordinal', 'Imported Symbol']
+ROW 1:
+  Importing Module: DataManager.dll
+  Imported DLL: Basic.dll
+  Hint: 0115
+  Ordinal: 
+  Imported Symbol: ?Decode@CBString@@QAEXXZ
+ROW 2:
+  Importing Module: DataManager.dll
+  Imported DLL: Basic.dll
+  Hint: 0037
+  Ordinal: 
+  Imported Symbol: ??1CBMemFile@@UAE@XZ
+ROW 3:
+  Importing Module: DataManager.dll
+  Imported DLL: Basic.dll
+  Hint: 001d
+  Ordinal: 
+  Imported Symbol: ??0CBMemFile@@QAE@HPADH@Z
 
-=== EXISTING INDEX FILE CANDIDATES ===
-analysis-output/Import_ShaoLinLogin.log | 20,369 bytes
-analysis-output/Launcher_StringXrefs.log | 20,844 bytes
-analysis-results/ClientA_FunctionCatalog_Reconciliation_20261127.md | 3,552 bytes
-analysis-results/ClientA_FunctionCatalog_UpdatePreview_20261127.md | 2,432 bytes
-analysis-results/CrossModuleRelationshipDB/ExternalSymbolReferences.csv | 572,428 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/CrossModule_API_CallGraph.csv | 953,647 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/FunctionLevel_API_Call_Summary.csv | 3,089,079 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/FunctionLevel_API_Calls.csv | 6,312,360 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/IAT_Instruction_Classification.csv | 12,784,459 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/IAT_Reference_Matches.csv | 2,294,146 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/IAT_Reference_Matches_Corrected.csv | 7,616,608 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/InternalDLL_Imports.csv | 304,606 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Module_API_Dependency_Detail.csv | 93,034 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_Exports.csv | 1,153,119 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_ImportExport_Resolution.csv | 724,797 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_ImportExport_Resolution_Summary.txt | 1,100 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_ImportExport_Summary.txt | 297,803 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_Imports.csv | 375,803 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_Imports_WithIAT.csv | 467,950 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_Imports_WithIAT_Corrected.csv | 516,741 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/PE_InternalImportResolution.csv | 490,552 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/ShaoLinExe_FunctionLevel_API_Calls.csv | 4,437,075 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Unmapped_CallSite_Objdump_Functions.txt | 27,898 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Unmapped_CallSite_Range_Analysis.txt | 5,908 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Unmapped_IAT_CallSite_Disassembly.txt | 210,672 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Unmapped_IAT_CallSite_Investigation.txt | 33,896 bytes
-analysis-results/CrossModuleRelationshipDB/PE_ImportExport/Verified_IAT_API_Calls.csv | 12,053,352 bytes
-analysis-results/CrossModuleRelationshipDB/References_AllModules.csv | 185,227,829 bytes
-analysis-results/GlobalRelationships/404.dll/References_v2.csv | 626,476 bytes
-analysis-results/GlobalRelationships/Basic.dll/References_v2.csv | 2,694,908 bytes
-analysis-results/GlobalRelationships/DataManager.dll/References_v2.csv | 1,317,628 bytes
-analysis-results/GlobalRelationships/FxTool.dll/References_v2.csv | 6,149,085 bytes
-analysis-results/GlobalRelationships/IJL15.DLL/References_v2.csv | 4,664,750 bytes
-analysis-results/GlobalRelationships/InsBig5.dll/References_v2.csv | 571,102 bytes
-analysis-results/GlobalRelationships/InsGB.dll/References_v2.csv | 563,394 bytes
-analysis-results/GlobalRelationships/MSVCP60.DLL/References_v2.csv | 5,139,156 bytes
-analysis-results/GlobalRelationships/MissionK.dll/References_v2.csv | 8,398,093 bytes
-analysis-results/GlobalRelationships/NetThread.dll/References.csv | 1,047,280 bytes
-analysis-results/GlobalRelationships/NetThread.dll/References_v2.csv | 2,171,622 bytes
-analysis-results/GlobalRelationships/NiAnimation11VC60.dll/References_v2.csv | 14,980,712 bytes
-analysis-results/GlobalRelationships/NiCollision11VC60.dll/References_v2.csv | 13,360,146 bytes
-analysis-results/GlobalRelationships/NiDX8Renderer11VC60.dll/References_v2.csv | 13,887,026 bytes
-analysis-results/GlobalRelationships/NiMain11VC60.dll/References_v2.csv | 23,700,067 bytes
-analysis-results/GlobalRelationships/NiOldParticle11VC60.dll/References_v2.csv | 2,751,859 bytes
-analysis-results/GlobalRelationships/NiParticle11VC60.dll/References_v2.csv | 7,581,888 bytes
-analysis-results/GlobalRelationships/NiSystem11VC60.dll/References_v2.csv | 493,695 bytes
-analysis-results/GlobalRelationships/ShaoLin.exe/References_v2.csv | 85,654,433 bytes
-analysis-results/GlobalRelationships/ShaoLinLogin.exe/References_v2.csv | 21,041,504 bytes
-analysis-results/GlobalRelationships/UIBase.dll/References_v2.csv | 6,309,492 bytes
-analysis-results/GlobalRelationships/libmySQL.dll/References_v2.csv | 3,391,134 bytes
-analysis-results/XREF_NetThread.dll_100091db.txt | 366 bytes
-analysis-results/XREF_NetThread.dll_10009655.txt | 364 bytes
-analysis-results/XREF_NetThread.dll_10009687.txt | 476 bytes
-analysis-results/XREF_NetThread.dll_10009e78.txt | 356 bytes
-analysis-results/XREF_NetThread.dll_1000a67f.txt | 342 bytes
-logs/BuildFunctionCatalog.log | 5,135 bytes
-logs/Export_404.log | 5,275 bytes
-logs/Export_Basic.log | 5,289 bytes
-logs/Export_ShaoLin.log | 5,305 bytes
-logs/FunctionCatalogExport/ExportSummary.csv | 699 bytes
-logs/Import_ClientA.log | 128,854 bytes
-logs/InspectCandidateFunctionReferences.log | 6,354 bytes
-logs/InspectUnresolvedCallSites.log | 18,698 bytes
-logs/XREF_100091db.log | 4,248 bytes
-registry/ClientA_FunctionCatalog.backup_20261127_201551.csv | 614,256 bytes
-registry/ClientA_FunctionCatalog.backup_20261127_222010.csv | 524,467 bytes
-registry/ClientA_FunctionCatalog.backup_20261128_014925.csv | 4,705,114 bytes
-registry/ClientA_FunctionCatalog.csv | 4,561,356 bytes
-registry/ClientA_FunctionCatalog.csv.pre_004377c8 | 614,200 bytes
-registry/ClientA_FunctionCatalog.csv.pre_launcher_sync | 609,038 bytes
-registry/ClientA_FunctionCatalog_DECOMPILE_PREVIEW.csv | 4,561,356 bytes
-registry/ClientA_FunctionCatalog_MERGED_PREVIEW.csv | 4,705,114 bytes
-registry/ClientA_FunctionClassification.csv | 6,526,141 bytes
-scripts/AnalyzeUnmappedCallSiteRanges.py | 2,107 bytes
-scripts/BatchExportFunctions.java | 5,070 bytes
-scripts/BuildCrossModuleAPICallGraph.py | 3,855 bytes
-scripts/BuildFunctionCatalog.java | 3,258 bytes
-scripts/BuildFunctionLevelAPICallGraph.py | 4,799 bytes
-scripts/ClassifyIATInstructions.py | 3,410 bytes
-scripts/ExportAllProgramCatalogs.sh | 2,425 bytes
-scripts/ExportFunctionAddresses.java | 1,844 bytes
-scripts/ExportFunctionXrefs.java | 3,487 bytes
-scripts/ExportProgramFunctions.java | 4,328 bytes
-scripts/ExportTopShaoLinAPIHotspotDecompiles.py | 1,582 bytes
-scripts/ExtractPEImportExport.py | 4,402 bytes
-scripts/ExtractPEImportExport.py.bak_before_hex_hint_fix | 4,391 bytes
-scripts/FindCallers.java | 611 bytes
-scripts/FindCheckVersionCallers.java | 1,243 bytes
-scripts/FindFunctionCallers.java | 1,794 bytes
-scripts/FindJpegOutputCallers.java | 1,264 bytes
-scripts/FindLauncherStringXrefs.java | 2,906 bytes
-scripts/FindSHA1Callers.java | 1,854 bytes
-scripts/FindWrapperCallers.java | 711 bytes
-scripts/InspectAllImageHelperCalls.java | 1,836 bytes
-scripts/InspectBitstreamCallback.java | 949 bytes
-scripts/InspectBitstreamCallerFunctions.java | 969 bytes
-scripts/InspectBitstreamCallerRegion.java | 771 bytes
-scripts/InspectBitstreamCallers.java | 1,030 bytes
-scripts/InspectBitstreamWriterCallers.java | 1,136 bytes
-scripts/InspectBitstreamWriterXrefs.java | 900 bytes
-scripts/InspectCallSites.java | 682 bytes
-scripts/InspectCallbackManagement.java | 1,122 bytes
-scripts/InspectCallbackSlots.java | 1,186 bytes
-scripts/InspectCandidateFunctionReferences.java | 1,255 bytes
-scripts/InspectImageCallbacks.java | 717 bytes
-scripts/InspectImageCallerFlow.java | 1,527 bytes
-scripts/InspectImageHelperCallers.java | 1,980 bytes
-scripts/InspectImportSymbols.java | 479 bytes
-scripts/InspectImportsAndCPU.java | 609 bytes
-scripts/InspectLogin743C0References.java | 684 bytes
-scripts/InspectLoginAllocatorCallers.java | 644 bytes
-scripts/InspectLoginCallerAssembly.java | 606 bytes
-scripts/InspectLoginCallerBufferFlow.java | 514 bytes
-scripts/InspectLoginCallerBufferFlow2.java | 515 bytes
-scripts/InspectLoginCallerContext.java | 974 bytes
-scripts/InspectLoginCallerContinuation.java | 921 bytes
-scripts/InspectLoginCallerFunctionBoundary.java | 598 bytes
-scripts/InspectLoginCallerOutputFields.java | 557 bytes
-scripts/InspectLoginCallerTail.java | 567 bytes
-scripts/InspectLoginFunctionCallers.java | 488 bytes
-scripts/InspectLoginImportSlots.java | 1,730 bytes
-scripts/InspectLoginWriterCallSites.java | 918 bytes
-scripts/InspectNetThreadKeyExports.java | 2,421 bytes
-scripts/InspectSHA1Callers.java | 1,315 bytes
-scripts/InspectUnmappedCallSiteDisassembly.py | 1,632 bytes
-scripts/InspectUnresolvedCallSites.java | 2,412 bytes
-scripts/InvestigateUnmappedIATCallSites.py | 1,927 bytes
-scripts/MapUnmappedCallsToObjdumpFunctions.py | 2,169 bytes
-scripts/RebuildIATWithImageBase.py | 2,476 bytes
-scripts/RegistryExportFunctions.java | 20,500 bytes
-scripts/RegistryExportFunctions.java.pre-fix | 12,323 bytes
-scripts/RegistryExportFunctions.java.pre_crash_detection | 18,744 bytes
-scripts/RegistryExportFunctions.java.pre_dry_run_0008_0010 | 20,499 bytes
-scripts/RegistryExportFunctions.java.pre_live_0008_0010 | 20,499 bytes
-scripts/RegistryExportFunctions.java.pre_live_export | 20,499 bytes
-scripts/RegistryExportFunctions.java.pre_pending_filter | 19,788 bytes
-scripts/RegistryExportFunctions.java.pre_registry_attempt | 18,547 bytes
-scripts/RegistryExportFunctions.java.pre_rollback | 12,237 bytes
-scripts/RegistryExportFunctions.java.pre_txt_attempt | 18,563 bytes
-scripts/RegistryExportFunctions.java.pre_zero_pending_handling | 20,432 bytes
-scripts/RegistryExportFunctions.java.transaction_protected | 18,547 bytes
-scripts/RematchIATReferences.py | 3,203 bytes
-scripts/ResolvePEImports.py | 2,913 bytes
-scripts/ScanLoginCallbackConstants.java | 988 bytes
-scripts/ScanLoginCallbackWrites.java | 827 bytes
-scripts/TraceLoginBitmapCallers.java | 1,934 bytes
-scripts/TraceLoginBitmapXrefs.java | 1,877 bytes
-scripts/ValidateIATCalls.py | 1,825 bytes
+===========================================================================
+FILE: GlobalRelationships/ShaoLin.exe/References_v2.csv
+SIZE: 85,654,433 bytes
+COLUMNS: ['Source Function Key', 'Source Function', 'Source Function Address', 'Reference From', 'Source Context', 'Reference To', 'Target Context', 'Reference Type', 'Reference Class', 'Operand Index', 'Is Primary', 'Target Function Key', 'Target Function', 'Target Function Address', 'Target Function Offset', 'Target Symbol', 'Target Symbol Type', 'Target Data Type']
+ROW 1:
+  Source Function Key: 
+  Source Function: 
+  Source Function Address: 
+  Reference From: 00401005
+  Source Context: NAMED_DATA
+  Reference To: 00502a40
+  Target Context: FUNCTION_ENTRY
+  Reference Type: UNCONDITIONAL_CALL
+  Reference Class: FUNCTION_CALL
+  Operand Index: 0
+  Is Primary: true
+  Target Function Key: SO-CA-ShaoLin.exe-00502a40
+  Target Function: FUN_00502a40
+  Target Function Address: 00502a40
+  Target Function Offset: 
+  Target Symbol: FUN_00502a40
+  Target Symbol Type: Function
+  Target Data Type: 
+ROW 2:
+  Source Function Key: SO-CA-ShaoLin.exe-0040100f
+  Source Function: thunk_FUN_006596cd
+  Source Function Address: 0040100f
+  Reference From: 0040100f
+  Source Context: FUNCTION_ENTRY
+  Reference To: 006596cd
+  Target Context: FUNCTION_ENTRY
+  Reference Type: UNCONDITIONAL_JUMP
+  Reference Class: CONTROL_FLOW
+  Operand Index: 0
+  Is Primary: true
+  Target Function Key: SO-CA-ShaoLin.exe-006596cd
+  Target Function: FUN_006596cd
+  Target Function Address: 006596cd
+  Target Function Offset: 
+  Target Symbol: FUN_006596cd
+  Target Symbol Type: Function
+  Target Data Type: 
+ROW 3:
+  Source Function Key: SO-CA-ShaoLin.exe-00401014
+  Source Function: thunk_FUN_0060d500
+  Source Function Address: 00401014
+  Reference From: 00401014
+  Source Context: FUNCTION_ENTRY
+  Reference To: 0060d500
+  Target Context: FUNCTION_ENTRY
+  Reference Type: UNCONDITIONAL_JUMP
+  Reference Class: CONTROL_FLOW
+  Operand Index: 0
+  Is Primary: true
+  Target Function Key: SO-CA-ShaoLin.exe-0060d500
+  Target Function: FUN_0060d500
+  Target Function Address: 0060d500
+  Target Function Offset: 
+  Target Symbol: FUN_0060d500
+  Target Symbol Type: Function
+  Target Data Type: 
 
-Candidate files: 148
+===========================================================================
+FILE: GlobalRelationships/NetThread.dll/References_v2.csv
+SIZE: 2,171,622 bytes
+COLUMNS: ['Source Function Key', 'Source Function', 'Source Function Address', 'Reference From', 'Source Context', 'Reference To', 'Target Context', 'Reference Type', 'Reference Class', 'Operand Index', 'Is Primary', 'Target Function Key', 'Target Function', 'Target Function Address', 'Target Function Offset', 'Target Symbol', 'Target Symbol Type', 'Target Data Type']
+ROW 1:
+  Source Function Key: SO-CA-NetThread.dll-10001000
+  Source Function: CPackError
+  Source Function Address: 10001000
+  Reference From: 10001004
+  Source Context: FUNCTION_INTERIOR
+  Reference To: Stack[-0x8]
+  Target Context: STACK
+  Reference Type: WRITE
+  Reference Class: STACK_REFERENCE
+  Operand Index: 0
+  Is Primary: true
+  Target Function Key: 
+  Target Function: 
+  Target Function Address: 
+  Target Function Offset: 
+  Target Symbol: 
+  Target Symbol Type: 
+  Target Data Type: 
+ROW 2:
+  Source Function Key: SO-CA-NetThread.dll-10001000
+  Source Function: CPackError
+  Source Function Address: 10001000
+  Reference From: 10001007
+  Source Context: FUNCTION_INTERIOR
+  Reference To: Stack[-0x8]
+  Target Context: STACK
+  Reference Type: READ
+  Reference Class: STACK_REFERENCE
+  Operand Index: 1
+  Is Primary: true
+  Target Function Key: 
+  Target Function: 
+  Target Function Address: 
+  Target Function Offset: 
+  Target Symbol: 
+  Target Symbol Type: 
+  Target Data Type: 
+ROW 3:
+  Source Function Key: SO-CA-NetThread.dll-10001000
+  Source Function: CPackError
+  Source Function Address: 10001000
+  Reference From: 1000100a
+  Source Context: FUNCTION_INTERIOR
+  Reference To: Stack[0x4]
+  Target Context: STACK
+  Reference Type: READ
+  Reference Class: STACK_REFERENCE
+  Operand Index: 1
+  Is Primary: true
+  Target Function Key: 
+  Target Function: 
+  Target Function Address: 
+  Target Function Offset: 
+  Target Symbol: 
+  Target Symbol Type: 
+  Target Data Type: 
