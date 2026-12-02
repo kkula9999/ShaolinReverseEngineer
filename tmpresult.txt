@@ -1,37 +1,34 @@
-REV: SO-20261202-212747-bc05ac
+REV: SO-20261202-213732-cabe79
 === GLOBAL VALIDATION ===
 Files: 47918
-Modules: 1
+Modules: 21
 
 === STRUCTURE COUNTS ===
-MISSING_METADATA: 47918
 BODY_BRACES_PRESENT: 47918
 SIGNATURE_PATTERN_FOUND: 47918
 
 === FILES BY MODULE ===
-MISSING: 47918
+404.dll: 8
+Basic.dll: 726
+DataManager.dll: 175
+FxTool.dll: 2753
+IJL15.DLL: 417
+InsBig5.dll: 94
+InsGB.dll: 94
+MSVCP60.DLL: 2821
+MissionK.dll: 1601
+NetThread.dll: 395
+NiAnimation11VC60.dll: 1646
+NiCollision11VC60.dll: 612
+NiDX8Renderer11VC60.dll: 2427
+NiMain11VC60.dll: 3556
+NiOldParticle11VC60.dll: 378
+NiParticle11VC60.dll: 1046
+NiSystem11VC60.dll: 155
+ShaoLin.exe: 22123
+ShaoLinLogin.exe: 5077
+UIBase.dll: 1171
+libmySQL.dll: 643
 
 === ANOMALIES (MAX 20) ===
-MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-10001000.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-10001020.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-1000109b.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-100056ee.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-100056f4.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-100056fa.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-100057a5.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-404.dll-10005842.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001000.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001020.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001050.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001060.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001090.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-100010b0.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-100010d0.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-100010f0.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001110.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001130.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001150.txt
-MISSING Program,Function,Address,Size,Function Key: SO-CA-Basic.dll-10001170.txt
-
-=== SIGNATURE PATTERN SAMPLES (MAX 10) ===
 NONE
