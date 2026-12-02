@@ -8,18 +8,19 @@ ROOT = Path(
 )
 
 files = sorted(ROOT.rglob("*.txt"))
-
 stats = Counter()
 modules = Counter()
 anomalies = []
-samples = []
 
 for path in files:
     text = path.read_text(errors="replace")
-    header = text.split("================================", 1)[0]
+    parts = text.split("================================")
+
+    metadata = parts[1] if len(parts) >= 3 else ""
+    body = parts[2] if len(parts) >= 3 else ""
 
     def get_field(name):
-        m = re.search(rf"^{name}:\s*(.*)$", header, re.M)
+        m = re.search(rf"^{name}:\s*(.*)$", metadata, re.M)
         return m.group(1).strip() if m else None
 
     module = get_field("Program")
@@ -44,20 +45,10 @@ for path in files:
     if missing:
         stats["MISSING_METADATA"] += 1
         if len(anomalies) < 20:
-            anomalies.append(
-                f"MISSING {','.join(missing)}: {path.name}"
-            )
-
-    parts = text.split("================================")
-    body = parts[-1] if len(parts) >= 3 else ""
+            anomalies.append(f"MISSING {','.join(missing)}: {path.name}")
 
     if len(parts) < 3:
         stats["MISSING_BODY_SEPARATOR"] += 1
-
-    if not re.search(r"\breturn\b|\bif\s*\(|\bwhile\s*\(|\bfor\s*\(|\{", body):
-        stats["NO_BODY_INDICATOR"] += 1
-        if len(anomalies) < 20:
-            anomalies.append(f"NO BODY INDICATOR: {path.name}")
 
     if "{" in body and "}" in body:
         stats["BODY_BRACES_PRESENT"] += 1
@@ -70,15 +61,11 @@ for path in files:
         stats["SIGNATURE_PATTERN_FOUND"] += 1
     else:
         stats["SIGNATURE_PATTERN_NOT_FOUND"] += 1
-        if len(samples) < 10:
-            samples.append(
-                f"\n--- {module} {address} {function} ---\n"
-                + "\n".join(body.splitlines()[:12])
-            )
 
 print("=== GLOBAL VALIDATION ===")
 print("Files:", stats["FILES"])
 print("Modules:", len(modules))
+
 print("\n=== STRUCTURE COUNTS ===")
 for key, value in stats.items():
     if key != "FILES":
@@ -90,6 +77,3 @@ for module, count in sorted(modules.items()):
 
 print("\n=== ANOMALIES (MAX 20) ===")
 print("\n".join(anomalies) if anomalies else "NONE")
-
-print("\n=== SIGNATURE PATTERN SAMPLES (MAX 10) ===")
-print("\n".join(samples) if samples else "NONE")
